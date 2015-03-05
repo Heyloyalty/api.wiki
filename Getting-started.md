@@ -65,7 +65,7 @@ This example shows how to get members from a list in PHP. It uses the Guzzle HTT
 
 To achieve access to our API with .NET, the following is an example which can grant you access
 
-<div class="alert alert-info"><a href="/docs/examplefiles/vs2013" title="download project">Download visual studio 2013 example files</a></div>
+
 
 	using System;
     using System.Collections;

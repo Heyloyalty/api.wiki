@@ -1,5 +1,3 @@
-# Lists
-
 * [Get lists](#list)
 * [Get a single list](#show)
 * [Create a list](#create)

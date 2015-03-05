@@ -1,5 +1,3 @@
-# Members
-
 * [List members](#list)
 * [Get a single member](#show)
 * [Create a member](#create)

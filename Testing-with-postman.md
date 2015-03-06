@@ -1,6 +1,6 @@
 Postman is a chrome extension you can get from the chrome web store, the app can be used to make request and test api's 
 
-<a href="http://www.getpostman.com/">Get Postman</a>
+<a href="http://www.getpostman.com/" target="_blank">Get Postman</a>
 
 Our postman collecton: https://www.getpostman.com/collections/c3f1dacfadd85fccf7a7
 

@@ -35,9 +35,9 @@ Example of how to generate a request signature:
 <a name="example"></a>
 ## Code example
 
-This example shows how to get members from a list in PHP. It uses the Guzzle HTTP client version 5.0. Read the Guzzle documentation <a href="http://guzzle.readthedocs.org/en/latest/index.html">here</a>
+This example shows how to get members from a list in PHP. It uses the Guzzle client version 3.8. Read the Guzzle documentation <a href="http://guzzle.readthedocs.org/en/latest/index.html">here</a>
 
-	use GuzzleHttp\Client;
+	use Guzzle\Http\Client;
 	
 	define('API_KEY', 'xxxxxxxxxxxxxxxxxxx');
 	define('API_SECRET', 'xxxxxxxxxxxxxxxxxxxxxxxxxxxx');

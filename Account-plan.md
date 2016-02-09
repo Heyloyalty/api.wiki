@@ -6,25 +6,23 @@ When issuing calls to the Heyloyalty Partner API you will be able to manage your
 <b> Partner API URL: https://api.heyloyalty.com/reseller</b>
 <div class="alert alert-info">All examples assumes that you are already authenticated. <a href="/docs/introduction">see how to authenticate</a></div>
 
-* [Get account users](#users)
-* [Get a single account user](#show)
-* [Create an account  user](#create)
-* [Edit an account  user](#edit)
-* [Delete an account user](#delete)
+* [Get account plan](#plan)
+* [Create an account  plan](#create)
+* [Update an account  plan](#edit)
 
-<a name="users"></a>
-## Get account users
-Gets all user by account id
+<a name="plan"></a>
+## Get account plan
+Gets account plan by account id
 
-<pre><code>GET /accounts/:id/users</code></pre>
+<pre><code>GET /accounts/:id/plan</code></pre>
 
 ### Parameters
 This method takes no parameters
 
 ### Example
-Get all users with account id 1
+Get plan with with account id 1
 
-<pre><code>http://api.heyloyalty.com/reseller/accounts/1/users</code></pre>
+<pre><code>http://api.heyloyalty.com/reseller/accounts/1/plan</code></pre>
 
 ### Response
 Status 200 ok
@@ -32,17 +30,12 @@ Status 200 ok
 <pre><code>
 [
     {
-        "id": "1",
-        "is_admin": "1",
-        "is_shop": null,
-        "role_id": "1",
-        "name": "John",
-        "email": "john@doe.com",
-        "system_language_id": "1",
-       "reference_id": "1",
-        "timezone_id": "326",
-        "created_at": "2014-01-01 00:00:00",
-        "updated_at": "2014-01-01 00:00:00"
+        "planName": "freemium",
+        "accountId": "1",
+        "emailHardValue": "300",
+        "emailSoftValue": "100",
+        "smsHardValue": "300",
+        "smsSoftValue": "100"
     }
 ]
 </code></pre>
@@ -50,66 +43,32 @@ Status 200 ok
 <b>Account don't excist</b><br/>
 Status 404 account not found
 
-<a name="show"></a>
-## Get a single account user
-Gets a user by account id and user id
-
-<pre><code>GET /accounts/:id/users/:id</code></pre>
-
-### Parameters
-This method takes no parameters
-
-### Example
-Get a user with account id 1 and user id 1
-
-<pre><code>http://api.heyloyalty.com/reseller/accounts/1/users/1</code></pre>
-
-### Response
-Status 200 ok
-<pre><code>
-{
-    "id": "1",
-    "is_admin": "1",
-    "is_shop": null,
-    "role_id": "1",
-    "name": "John",
-    "email": "john@doe.com",
-    "system_language_id": "1",
-   "reference_id": "1",
-    "timezone_id": "326",
-    "created_at": "2014-01-01 00:00:00",
-    "updated_at": "2014-01-01 00:00:00"
-}
-
-</code></pre>
-
-### Error response
-<b>Account don't excist</b><br/>
-Status 404 account not found<br/>
-
-<b>User not found</b><br/>
-Status 404 user not found<br/>
+<b>Plan don't excist</b><br/>
+Status 404 plan not found
 
 <a name="create"></a>
-## Create an account user
-Creates a new user on an account
+## Create an account plan
+Creates a new plan on an account
 
-<pre><code>POST /accounts/:id/users</code></pre>
+<pre><code>POST /accounts/plan/create</code></pre>
 
 ### Parameters
 Name         | Description                                      | Type      | Required                                        
 ------------ | -------------------------------------------------|-----------|----------
-name         | name on the user                                 | string    | x
-email        | email on the user                                | string    | x
-password     | password on the user, minimum 8 characters       | string    | x
+plan_name         | name on the plan                                 | string    | x
+account_id        | id for the account                                | string    | x
+email_hard_value     | email hard value       | string    | x
+email_soft_value     | email soft value       | string    | x
+sms_hard_value     | sms hard value       | string    | x
+sms_soft_value     | sms soft value       | string    | x
 
 ### Example
 Creates a user on account with id 1
 
-<pre><code> http://api.heyloyalty.com/reseller/account/1/users/?name=john doe&email=john@doe.com&password=cHx0f7BB&reference_id=SB-1232</code></pre>
+<pre><code> http://api.heyloyalty.com/reseller/account/1/users/?plan_name=freemium &account_id=1&email_hard_value=300&email_soft_value=100&sms_hard_value=300&sms_soft_value=100</code></pre>
 
 ### Response
-On success returns the new user id
+On success returns the new plan id
 
 Status 200 ok
 
@@ -119,83 +78,23 @@ Status 200 ok
 <b>Account don't excist</b><br/>
 Status 404 account not found<br/>
 
-<b>Missing fields</b><br/>
-<pre><code>
-{
-    "name": [
-        "The name field is required."
-    ],
-    "email": [
-        "The email field is required."
-    ],
-    "password": [
-        "The password field is required."
-    ]
-}
-</code></pre>
-
-
 <a name="edit"></a>
-## Edit an account user
-Edits a user on an account
+## Update an account plan
+Update a plan on an account
 
-<pre><code>PUT /accounts/:id/users/:id</code></pre>
+<pre><code>PUT /accounts/:id/plan/update</code></pre>
 
 ### Parameters
-See create a user for [parameters](#create)
+See create a plan for [parameters](#create)
 
 ### Example
-Updates a user with account id 1 and user id 2
+Updates a plan with account id 1 
 
-<pre><code>http://api.heyloyalty.com/reseller/accounts/1/users /2/?name=John Doe&email=john@doe.com&password=hgyt9J36Hi&reference_id=SB-2332</code></pre>
+<pre><code>http://api.heyloyalty.com/reseller/accounts/1/plan/update/?plan_name=freemium &account_id=1&email_hard_value=300&email_soft_value=100&sms_hard_value=300&sms_soft_value=100</code></pre>
 
 ### Response
 Status 204 on content
 
 ### Error response
-<b>Account don't excist</b><br/>
-Status 404 account not found<br/>
-
-<b>User don't excist</b><br/>
-Status 404 user not found<br/>
-
-<b>Missing fields</b><br/>
-<pre><code>
-{
-    "name": [
-        "The name field is required."
-    ],
-    "email": [
-        "The email field is required."
-    ],
-    "password": [
-        "The password field is required."
-    ]
-}
-</code></pre>
-
-<a name="delete"></a>
-## Delete an account user
-Deletes a user on an account
-
-<div class="alert alert-danger">Warning: this action can NOT be undone.</div>
-
-<pre><code>DELETE /accounts/:id/users/:id</code></pre>
-
-### Parameters
-This method takes no parameters
-
-### Example
-Deletes a user on account with id 1 and user id 2
-
-<pre><code>http://api.heyloyalty.com/reseller/accounts/1/users/1</code></pre>
-
-### Response
-Status 204 on content
-
-### Error response
-<b>Account don't excist</b><br/>
-Status 404 account not found<br/>
-
-<b>User don't excist</b><br/>
-Status 404 user not found<br/>
+<b>Plan don't excist</b><br/>
+Status 404 plan not found<br/>

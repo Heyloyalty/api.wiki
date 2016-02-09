@@ -6,7 +6,7 @@ When issuing calls to the Heyloyalty Partner API you will be able to manage your
 <b> Partner API URL: https://api.heyloyalty.com/reseller</b>
 <div class="alert alert-info">All examples assumes that you are already authenticated. <a href="/docs/introduction">see how to authenticate</a></div>
 
-* [Get account plan](#plan)
+* [Get an account plan](#plan)
 * [Create an account  plan](#create)
 * [Update an account  plan](#edit)
 

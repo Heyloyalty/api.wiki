@@ -157,6 +157,7 @@ address_2    | account address 2                                | string    |
 zipcode      | account zipcode                                  | string    |
 city         | account city                                     | string    |
 cvr_no       | your company cvr number                          | int       |
+type       | active, demo or suspened                          | int       |
 
 ### Examples
 Minimum parameters for creating an account.
@@ -194,6 +195,9 @@ Updates an account name
 
 <pre><code> https://api.heyloyalty.com/reseller/accounts/1/?name=MyCompany </code></pre>
 
+Suspend an account
+
+<pre><code> https://api.heyloyalty.com/reseller/accounts/1/?name=MyCompany&type=suspended </code></pre>
 ### Response
 Status 204 no content
 

@@ -3,6 +3,7 @@
 * [Create a member](#create)
 * [Edit a member](#edit)
 * [Delete a member](#delete)
+* [Import members](#import)
 
 <a name="list"></a>
 ## List members
@@ -268,3 +269,61 @@ Status 404 list not found
 
 <b>Member not found</b><br/>
 Status 404 not found
+
+
+<a name="import"></a>
+## Import members
+
+Import adds or updates members in bulk
+
+	POST /lists/:listid/import
+
+### Parameters
+
+Name			| Description                   | Default
+---------------	| ----------------------------- | -------
+fields_selected	| Array of fields that import file contains, should correspond to list fields | Needs at least mobile or email
+date_format		| Date format for all dates included in import file	| Y-m-d
+skip_header_line | Whether or not the import file has a header line, meaning to skip the first line in import file | 1 or 0
+trigger_autoresponder | Should autoresponders be triggered when importing members | 1 or 0
+handle_existing | How to update imported members, if member already exists in list, update or ignore the specific member | update or ignore
+duplicate_field | Which list field is recognized as duplicate | Can be any list field, normally email or mobile
+sendErrorsTo | Which email to send import errors to | Any valid email
+
+Import file format is default CSV format, and can contain header or not.
+
+### Example
+
+Here we use standard list fields, and custom list fields, points and date_last_payment, example:
+
+	firstname,lastname,email,mobile,points,date_last_payment
+	john,doe,john@doe.com,12345678,227,2015-01-01
+	jane,doe,jane@doe.com,87654321,880,2015-01-02
+
+All parameters are sent as POST fields:
+
+Name					| Example
+-----------------------	| -------
+fields_selected			| [firstname,lastname,mobile,points,date_last_payment]
+date_format				| Y-m-d
+skip_header_line		| 1
+trigger_autoresponder	| 0
+handle_existing			| update
+duplicate_field			| email
+sendErrorsTo			| support@heyloyalty.com
+
+Full POST for fields would look like this:
+
+	fields_selected[]=firstname&fields_selected[]=lastname&fields_selected[]=email&fields_selected[]=mobile&fields_selected[]=points&fields_selected[]=date_last_payment&date_format=Y-m-d&skip_header_line=1&trigger_autoresponder=0&handle_existing=update&duplicate_field=email&sendErrorsTo=support@heyloyalty.com
+
+Now the last thing is to add POST file as text/csv
+
+### Response
+
+	Statuscode 200 OK
+
+### Error response
+
+	Statuscode 500 Internal Server Error
+
+Other import errors will be sent to sendErrorsTo paramete

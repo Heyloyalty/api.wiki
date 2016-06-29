@@ -245,7 +245,7 @@ The method does not return anything on success.
 
 <a name="delete"></a>
 ## Delete a list
-
+<b> Warning!!</b> when you delete a list all your campaigns that are sent from that list is also <b>deleted.</b>
 Deletes a member.
 
 	DELETE /lists/:id

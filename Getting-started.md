@@ -33,6 +33,9 @@ Example of how to generate a request signature:
 	$signature = base64_encode(hash_hmac('sha256', 'Fri, 24 May 2013 13:16:26 GMT', 'API_SECRET'));
 
 <a name="example"></a>
+## Php client
+
+One of our developers have made a <a href="https://github.com/SkouRene/HL-phpclient">phpclient</a>
 ## Code example
 
 This example shows how to get members from a list in PHP. It uses the Guzzle client version 3.8. Read the Guzzle documentation <a href="http://guzzle.readthedocs.org/en/latest/index.html">here</a>

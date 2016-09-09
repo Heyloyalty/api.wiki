@@ -305,12 +305,13 @@ All parameters are sent as POST fields:
 Name					| Example
 -----------------------	| -------
 fields_selected			| [firstname,lastname,mobile,points,date_last_payment]
-date_format				| Y-m-d
+date_format				| d-m-Y
 skip_header_line		| 1
 trigger_autoresponder	| 0
 handle_existing			| update
 duplicate_field			| email
 sendErrorsTo			| support@heyloyalty.com
+delimiter                       | , ; | :
 
 Full POST for fields would look like this:
 

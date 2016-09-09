@@ -283,12 +283,13 @@ Import adds or updates members in bulk
 Name			| Description                   | Default
 ---------------	| ----------------------------- | -------
 fields_selected	| Array of fields that import file contains, should correspond to list fields | Needs at least mobile or email
-date_format		| Date format for all dates included in import file	| Y-m-d
+date_format		| Date format for all dates included in import file	| d-m-Y
 skip_header_line | Whether or not the import file has a header line, meaning to skip the first line in import file | 1 or 0
 trigger_autoresponder | Should autoresponders be triggered when importing members | 1 or 0
 handle_existing | How to update imported members, if member already exists in list, update or ignore the specific member | update or ignore
 duplicate_field | Which list field is recognized as duplicate | Can be any list field, normally email or mobile
 sendErrorsTo | Which email to send import errors to | Any valid email
+delimiter | Which character is used to separate columns | komma, semicolon, pipe or colon
 
 Import file format is default CSV format, and can contain header or not.
 

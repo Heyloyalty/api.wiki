@@ -176,13 +176,13 @@ A list must have either an *email* or *mobile* field.
 
 ### Examples
 
-Parameters for creating a list named "Customers" with a firstname and email field.
+Parameters for creating a list named "Customers" that does not allow duplicates with a firstname and email field.
 
-	name=Customers&fields[0][type]=fixed&fields[0][name]=firstname&fields[1][type]=fixed&fields[1][name]=email
+	name=Customers&country_id=1&duplicates=disallow&fields[0][type]=fixed&fields[0][name]=firstname&fields[1][type]=fixed&fields[1][name]=email
 	
-Parameters for creating a list named "Customers" with an email field, and a custom field named "shoe_size".
+Parameters for creating a list named "Customers" that does not allow duplicates with an email field, and a custom field named "shoe_size".
 
-	name=Customers&fields[0][type]=fixed&fields[0][name]=email&fields[1][type]=custom&fields[1][format]=number&fields[1][name]=shoe_size&fields[1][label]=Shoe size
+	name=Customers&country_id=1&duplicates=disallow&fields[0][type]=fixed&fields[0][name]=email&fields[1][type]=custom&fields[1][format]=number&fields[1][name]=shoe_size&fields[1][label]=Shoe size
 	
 ### Response
 

@@ -154,7 +154,7 @@ The Format determines what kind of data a field can hold, and how input is prese
 The following formats are available:
 
 Name         | Description                        | Input                   
------------- | ---------------------------------------------------------------------------------
+------------ | -----------------------------------|----------------------------------------------
 text         | Text                               | A string with a maximum length of 255 characters.
 number       | Number                             | An integer
 date         | Date                               | An ISO 8601 date (YYYY-MM-DD) 

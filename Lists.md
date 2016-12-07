@@ -168,6 +168,7 @@ Name         | Description
 ------------ | -----------------------------
 type         | Field type. Can be "fixed" or "custom" 
 name         | Name of the field. When type is "fixed" this must match one of the Fixed field names. 
+fallback     | Field fallback. Default value, if field left empty this will be set. 
 format       | Field format. Only required for custom fields. 
 label        | Field label. Only required for custom fields. 
 options      | An array of options. Only required for custom fields with format "choice" or "multi". Each option should specify a label. For example `options[0][label]=First&options[1][label]=Second`

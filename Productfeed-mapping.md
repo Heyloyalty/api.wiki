@@ -84,7 +84,7 @@ Status: 201 Created
 
 Updates an productfeed mapping with an productfeed mapping id
 
-	PUT /integrations/productfeed-maaping/{id}
+	PUT /integrations/productfeed-mapping/{id}
 	
 ### Parameters
 

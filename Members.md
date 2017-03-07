@@ -163,6 +163,23 @@ Status: 200 OK
                 13
             ]
         }
+        },
+        "sex": {
+            "required_in_shop": null,
+            "visible_in_shop": 1,
+            "order": null,
+            "lock": "",
+            "fallback": "",
+            "type": "fixed",
+            "format": "choice",
+            "name": "sex",
+            "label": "Sex",
+            "options": {
+                "1": "Male",
+                "2": "Female"
+            },
+            "value": 2
+        }
     },
     "created_at": "2012-04-22 02:17:06",
     "updated_at": "2012-04-22 02:17:06"

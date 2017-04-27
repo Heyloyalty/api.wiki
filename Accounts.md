@@ -157,7 +157,7 @@ address_2    | account address 2                                | string    |
 zipcode      | account zipcode                                  | string    |
 city         | account city                                     | string    |
 cvr_no       | your company cvr number                          | int       |
-type       | active, demo or suspened                          | int       |
+type         | active, demo, freemium or suspended              | int       |
 
 ### Examples
 Minimum parameters for creating an account.

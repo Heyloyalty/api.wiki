@@ -223,7 +223,7 @@ Status: 201 Created
 	
 	{"id":"51a70b7cedf2886b17000000"}
 	
-_NB: if your list has mail opt-in active (default setting on any new list), you will recieve the "201 Created" status, even though the member is pending opt-in._
+_NB: if your list has mail opt-in active (default setting on any new list), you will recieve the "201 Created" status, even though the member is pending opt-in. The member will not appear normally on the list in Heyloyalty, but you can search for it, using the search function._
 
 ### Error response
 

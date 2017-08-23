@@ -196,6 +196,7 @@ Status 404 member not found
 ## Create a member
 
 Adds a new member to the list specified by an id.
+NB: If you plan on using gender or country, please check out these notes: https://support.heyloyalty.com/hc/en-us/articles/115001593169-3-8-API
 
 	POST /lists/:listid/members
 	

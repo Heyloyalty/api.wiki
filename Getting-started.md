@@ -37,28 +37,28 @@ Example of how to generate a request signature:
 
 One of our developers have made a <a href="https://github.com/SkouRene/HL-phpclient">phpclient</a>
 ## Header generation
-define('API_KEY', 'xxxxxxxx');
-define('API_SECRET', 'xxxxxxxxxxxxxxxxxx');
+The example shows how the headers are generated for the API server. The code snippet does not use any external libraries, which allows it to be used as _php -f script.php_ for rapid generation of headers.
 
-$host = 'https://api.heyloyalty.com';
+	define('API_KEY', 'xxxxxxxx');
+	define('API_SECRET', 'xxxxxxxxxxxxxxxxxx');
+	$host = 'https://api.heyloyalty.com';
 
-$requestTimestamp = gmdate("D, d M Y H:i:s") . ' GMT';
-$requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SECRET));
+	$requestTimestamp = gmdate("D, d M Y H:i:s") . ' GMT';
+	$requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SECRET));
 
-print "\r\n";
-print "--- Constants ---\r\n";
-print 'API Key: ' . API_KEY . "\n\r";
-print 'API Secret: ' . API_SECRET . "\n\r";
-print "--- Calculated Values ---\r\n";
-print 'Request Timestamp: ' . $requestTimestamp . "\n\r";
-print 'Request Signature: ' . $requestSignature . "\n\r";
-print "--- HTTP Headers ---\r\n";
-print 'X-Request-Timestamp: ' . $requestTimestamp . "\n\r";
-print 'Authorization: ' . 'Basic ' . base64_encode($requestTimestamp.':'.$requestSignature) . "\n\r";
-print "\r\n";
-print "\r\n";
-
-exit(0);
+	print "\r\n";
+	print "--- Constants ---\r\n";
+	print 'API Key: ' . API_KEY . "\n\r";
+	print 'API Secret: ' . API_SECRET . "\n\r";
+	print "--- Calculated Values ---\r\n";
+	print 'Request Timestamp: ' . $requestTimestamp . "\n\r";
+	print 'Request Signature: ' . $requestSignature . "\n\r";
+	print "--- HTTP Headers ---\r\n";
+	print 'X-Request-Timestamp: ' . $requestTimestamp . "\n\r";
+	print 'Authorization: ' . 'Basic ' . base64_encode($requestTimestamp.':'.$requestSignature) . "\n\r";
+	print "\r\n";
+	print "\r\n";
+	exit(0);
 
 ## Code example
 

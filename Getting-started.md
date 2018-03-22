@@ -36,6 +36,30 @@ Example of how to generate a request signature:
 ## Php client
 
 One of our developers have made a <a href="https://github.com/SkouRene/HL-phpclient">phpclient</a>
+## Header generation
+define('API_KEY', 'xxxxxxxx');
+define('API_SECRET', 'xxxxxxxxxxxxxxxxxx');
+
+$host = 'https://api.heyloyalty.com';
+
+$requestTimestamp = gmdate("D, d M Y H:i:s") . ' GMT';
+$requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SECRET));
+
+print "\r\n";
+print "--- Constants ---\r\n";
+print 'API Key: ' . API_KEY . "\n\r";
+print 'API Secret: ' . API_SECRET . "\n\r";
+print "--- Calculated Values ---\r\n";
+print 'Request Timestamp: ' . $requestTimestamp . "\n\r";
+print 'Request Signature: ' . $requestSignature . "\n\r";
+print "--- HTTP Headers ---\r\n";
+print 'X-Request-Timestamp: ' . $requestTimestamp . "\n\r";
+print 'Authorization: ' . 'Basic ' . base64_encode($requestTimestamp.':'.$requestSignature) . "\n\r";
+print "\r\n";
+print "\r\n";
+
+exit(0);
+
 ## Code example
 
 This example shows how to get members from a list in PHP. It uses the Guzzle client version 3.8. Read the Guzzle documentation <a href="http://guzzle.readthedocs.org/en/latest/index.html">here</a>

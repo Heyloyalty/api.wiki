@@ -55,7 +55,7 @@ The example shows how the headers are generated for the API server. The code sni
 	print 'Request Signature: ' . $requestSignature . "\n\r";
 	print "--- HTTP Headers ---\r\n";
 	print 'X-Request-Timestamp: ' . $requestTimestamp . "\n\r";
-	print 'Authorization: ' . 'Basic ' . base64_encode($requestTimestamp.':'.$requestSignature) . "\n\r";
+	print 'Authorization: ' . 'Basic ' . base64_encode(API_KEY .':'. $requestSignature) . "\n\r";
 	print "\r\n";
 	print "\r\n";
 	exit(0);

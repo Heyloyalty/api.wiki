@@ -47,9 +47,6 @@ The example shows how the headers are generated for the API server. The code sni
 	$requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SECRET));
 
 	print "\r\n";
-	print "--- Constants ---\r\n";
-	print 'API Key: ' . API_KEY . "\n\r";
-	print 'API Secret: ' . API_SECRET . "\n\r";
 	print "--- Calculated Values ---\r\n";
 	print 'Request Timestamp: ' . $requestTimestamp . "\n\r";
 	print 'Request Signature: ' . $requestSignature . "\n\r";

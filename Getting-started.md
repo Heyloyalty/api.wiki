@@ -41,7 +41,6 @@ The example shows how the headers are generated for the API server. The code sni
 
 	define('API_KEY', 'xxxxxxxx');
 	define('API_SECRET', 'xxxxxxxxxxxxxxxxxx');
-	$host = 'https://api.heyloyalty.com';
 
 	$requestTimestamp = gmdate("D, d M Y H:i:s") . ' GMT';
 	$requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SECRET));

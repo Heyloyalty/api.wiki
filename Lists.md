@@ -126,7 +126,7 @@ Name         | Description                                                      
 name         | Name of the list                                                                              |    x
 country_id   | Id of primary list country. (Fx. 1 for Denmark)                                               |    x
 duplicates   | How to handle duplicate members. Can be "allow", "allow_email", "allow_mobile" and "disallow".|    x
-fields       | An array of fields. Se below.                                                                 |
+fields       | An array of fields. Se below.                                                                 |    x
 
 ### Fields
 

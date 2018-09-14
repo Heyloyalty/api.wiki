@@ -4,9 +4,7 @@
 
 When issuing calls to the Heyloyalty Partner API you will be able to manage your partner accounts, by creating, editing, deleting and viewing usage. You will also be able to manage user accessibility for your accounts, by creating, editing or deleting partner account users.  
 
-<b>Partner API</b>
-
-Endpoint: https://api.heyloyalty.com/reseller
+<b>Endpoint:</b> https://api.heyloyalty.com/reseller
 
 <div class="alert alert-info">
 All examples assumes that you are authenticated prior to usage. <br>

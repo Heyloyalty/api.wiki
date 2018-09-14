@@ -8,7 +8,10 @@ When issuing calls to the Heyloyalty Partner API you will be able to manage your
 
 Endpoint: https://api.heyloyalty.com/reseller
 
-<div class="alert alert-info">All examples assumes that you are already authenticated. <a href="/Heyloyalty/api/wiki/Getting-started">see how to authenticate</a></div>
+<div class="alert alert-info">
+All examples assumes that you are authenticated. 
+<a href="/Heyloyalty/api/wiki/Getting-started">How to authenticate?</a>
+</div>
 
 
 * [Get account users](#users)

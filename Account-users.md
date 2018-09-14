@@ -10,7 +10,7 @@ Endpoint: https://api.heyloyalty.com/reseller
 
 <div class="alert alert-info">
 All examples assumes that you are authenticated prior to usage. <br><br>
-<a href="/Heyloyalty/api/wiki/Getting-started">How to authenticate?</a>
+<a href="/Heyloyalty/api/wiki/Getting-started">How to authenticate</a>?
 </div>
 <br>
 

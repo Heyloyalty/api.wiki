@@ -10,6 +10,7 @@ Endpoint: https://api.heyloyalty.com/reseller
 
 <div class="alert alert-info">All examples assumes that you are already authenticated. <a href="/Heyloyalty/api/wiki/Getting-started">see how to authenticate</a></div>
 
+
 * [Get account users](#users)
 * [Get a single account user](#show)
 * [Create an account  user](#create)

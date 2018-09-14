@@ -1,4 +1,6 @@
-<b>Warning!</b> requires reseller account. <a href="http://heyloyalty.com/partner" target="_blank">How to become a reseller</a><br/>
+<b>Important!</b> requires a reseller account. 
+
+<a href="http://heyloyalty.com/partner" target="_blank">How to become a reseller</a><br/>
 
 
 When issuing calls to the Heyloyalty Partner API you will be able to manage your partner accounts, by creating, editing, deleting and viewing usage. You will also be able to manage user accessibility for your accounts, by creating, editing or deleting partner account users.  

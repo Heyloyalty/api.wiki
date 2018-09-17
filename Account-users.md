@@ -12,6 +12,8 @@ Please see how to authenticate in the <a href="/Heyloyalty/api/wiki/Getting-star
 </div>
 <br>
 
+<div class="alert alert-info">All examples assumes that you are already authenticated. <a href="/docs/introduction">see how to authenticate</a></div>
+
 * [Get account users](#users)
 * [Get a single account user](#show)
 * [Create an account  user](#create)

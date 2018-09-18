@@ -43,7 +43,7 @@ Status: 200 OK
 
 Adds a new productfeed
 
-	POST /integrations/productfeed
+	POST /integrations/productfeed-mapping
 	
 ### Parameters
 Name         | Description                                      | Type      | Required                                        

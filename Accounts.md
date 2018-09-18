@@ -145,7 +145,7 @@ Creates a new account
 <pre><code> POST /accounts </code></pre>
 ### Parameters
 
-Name         | Description                                      | Type      | Reuqired                                        
+Name         | Description                                      | Type      | Required                                        
 ------------ | -------------------------------------------------|-----------|----------
 name         | account name                                     | string    | x
 firstname    | account firname                                  | string    |

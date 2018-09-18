@@ -53,7 +53,7 @@ Status 200 ok
 ]
 </code></pre>
 ### Error response
-<b>Account don't excist</b><br/>
+<b>Account doesn't exist</b><br/>
 Status 404 account not found
 
 <a name="show"></a>

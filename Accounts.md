@@ -135,7 +135,7 @@ Status 200 ok
 
 ### Error response
 
-<b>Account don't excist</b><br/>
+<b>Account doesn't exist</b><br/>
 Status 404 account not found
 
 <a name="create"></a>
@@ -157,7 +157,7 @@ address_2    | account address 2                                | string    |
 zipcode      | account zipcode                                  | string    |
 city         | account city                                     | string    |
 cvr_no       | your company cvr number                          | int       |
-type         | active, demo, freemium or suspended              | int       |
+type         | active, demo, freemium or suspended              | string    | x
 
 ### Examples
 Minimum parameters for creating an account.

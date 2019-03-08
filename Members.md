@@ -236,6 +236,8 @@ Status 400 bad request
 
 <pre><code>{"error":  "Either email or mobile field must be filled"}}</code></pre>
 
+NB: Make sure to allow the API to respond, when creating members, otherwise you may accidentally create the same member, before the API can return on events.
+
 <a name="edit"></a>
 ## Edit a member
 

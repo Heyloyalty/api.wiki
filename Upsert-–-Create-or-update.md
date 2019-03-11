@@ -7,10 +7,10 @@ The full URL would look like this https://api.heyloyalty.com/loyalty/v1/lists/32
 
 ##
 
-The function takes a standard json object, with a unique_field as the key for locating an existing member. 
+The function takes a standard json object, with a "unique_field" as the key for locating a possible existing member. Besides the unique_field, the functions needs a "member" object as the data for the member.
 
 ### Example
-Belov is a POST call made to a specific list
+Below is a POST call made to a specific list
 
 	{
 		"unique_field": "mobile",
@@ -54,7 +54,7 @@ Only the fields sent using the upsert, will be created or updated on the member.
 
 ## NOTES
 
-You can use any one of the fields on your the list as the identifier. If the unique_field isn’t unique, you will receive and error status and no members will be updated.
+You can use any one of the fields on your the list as the identifier. If the unique_field isn’t unique, you will receive an error status and no members will be updated.
 
 If you send an object with both mobile and email and a member exists with data matching your current object, but the unique_field does not match the member, you will receive a status 400 and a message saying “member_exists”.
 

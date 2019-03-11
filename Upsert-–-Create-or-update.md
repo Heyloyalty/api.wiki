@@ -54,8 +54,8 @@ Only the fields sent using the upsert, will be created or updated on the member.
 
 ## NOTES
 
-You can use any one of the fields on your the list as the identifier. If the unique_field isn’t unique, you will receive an error status and no members will be updated.
+* You can use any one of the fields on your the list as the identifier. If the unique_field isn’t unique, you will receive an error status and no members will be updated.
 
-If you send an object with both mobile and email and a member exists with data matching your current object, but the unique_field does not match the member, you will receive a status 400 and a message saying “member_exists”.
+* If you send an object with both mobile and email and a member exists with data matching your current object, but the unique_field does not match the member, you will receive a status 400 and a message saying “member_exists”.
 
-The maximum request size when using this function is 5mb.
+* The maximum request size when using this function is 5mb.

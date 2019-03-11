@@ -3,7 +3,7 @@ If you wish to create and/or update members on your list in a single action, you
 
 The function takes a POST event
 To use the function, you need to call /lists/[listId]/members/upsert
-The full URL would look like this https://api.heyloyalty.com/loyalty/v1/lists/323/members/upsert
+The full URL would look like this https://api.heyloyalty.com/loyalty/v1/lists/[listId]/members/upsert
 
 ##
 

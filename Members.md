@@ -1,9 +1,26 @@
+* [Request types](#Types)
 * [List members](#list)
 * [Get a single member](#show)
 * [Create a member](#create)
 * [Edit a member](#edit)
 * [Delete a member](#delete)
 * [Import members](#import)
+
+<a name="Types"></a>
+## Request types
+
+Member requests takes 5 types: GET, POST, PUT, PATCH and DELETE.
+
+Name         | Description                  
+------------ | ----------------------------- 
+GET          | will fetch a member
+POST         | will create a member
+PUT          | will update a member – any existing fields not defined will have its data deleted when using PUT
+PATCH        | will update specified fields on a member and leave any unsent fields untouched
+DELETE       | will delete a member
+
+
+
 
 <a name="list"></a>
 ## List members
@@ -244,7 +261,7 @@ _NB: If you use opt-in on your list and wish to skip the opt-in automation and c
 <a name="edit"></a>
 ## Edit a member
 
-Updates an existing member
+Updates an existing member. You can use either PUT or PATCH
 
 	PUT /lists/:listid/members/:id
 	
@@ -253,6 +270,19 @@ Updates an existing member
 The same parameters as Create member applies.
 
 Note that this method overrides all field values for the given member. This means you can't update a sigle fields value, and leave the rest of the values as is.
+
+
+	PATCH /lists/:listid/members/:id
+	
+### Parameters
+
+The same parameters as Create member applies.
+
+Note this method allows you to update one or several fields on a member, without affecting the others. Any fields not sent along in the PATCH CALL will not be updated.
+This is useful, if you want to minimize the amount of data sent, when updating a member.
+
+NOTE: If you have been using our smartupdate and it’s set to **ON**, you can continue using PUT as an update on existing lists, that only updates a single field and leaves the rest of them untouched.
+
 
 ### Response
 

@@ -263,6 +263,8 @@ _NB: If you use opt-in on your list and wish to skip the opt-in automation and c
 
 Updates an existing member. You can use either PUT or PATCH
 
+**PUT**
+
 	PUT /lists/:listid/members/:id
 	
 ### Parameters
@@ -271,6 +273,7 @@ The same parameters as Create member applies.
 
 Note that this method overrides all field values for the given member. This means you can't update a sigle fields value, and leave the rest of the values as is.
 
+**PATCH**
 
 	PATCH /lists/:listid/members/:id
 	

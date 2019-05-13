@@ -7,7 +7,7 @@
 <a name="about"></a>
 ## About the API
 
-The API uses a RESTful principle, and supports the HTTP verbs GET, POST, PUT, and DELETE for managing resources. **Please note that we are using the HTTPS protocol for securing your data.**
+The API uses a RESTful principle, and supports the HTTP verbs GET, POST, PUT, PATCH and DELETE for managing resources. **Please note that we are using the HTTPS protocol for securing your data.**
 
 The response body is always JSON format.
 

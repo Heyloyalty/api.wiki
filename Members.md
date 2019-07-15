@@ -328,6 +328,10 @@ Status 404 list not found
 <b>Member not found</b><br/>
 Status 404 not found
 
+### Note
+Make sure, not to update unsubscribed members. This will change the information originally given by the subscriber. This is not adviced.
+If the subscriber wishes to resubscribe, you should create a new member.
+
 
 <a name="import"></a>
 ## Import members

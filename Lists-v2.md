@@ -1,0 +1,139 @@
+* [Edit a list](#edit)
+
+## List lists
+
+Gets basic info about all lists check documentation for v1.
+
+Gets information about a single list check documentation for v1.
+
+Creates a new list check documentation for v1.
+
+### Parameters
+
+Name         | Description                                                                                   | Required 
+------------ | ----------------------------------------------------------------------------------------------|----------
+name         | Name of the list                                                                              |    
+country_id   | Id of primary list country. (Fx. 1 for Denmark)                                               |    
+duplicates   | How to handle duplicate members. Can be "allow", "allow_email", "allow_mobile" and "disallow".|    
+double_opt-in| Can be "0" disable double opt-in or "1" enable double opt-in                                  |       
+fields       | An array of fields. Se below.                                                                 |    
+
+### Fields
+
+Fields determine what kind of information can be stored on members who are added to the list. There are two types of fields, Fixed fields and Custom fields. A Fixed field has a predefined name, label and format, which can't be altered. Custom fields on the other hand, allows for customization of these attributes.
+
+The following Fixed fields are available:
+
+Name         | Format                   
+------------ | -----------------------------
+firstname    | Text
+lastname     | Text
+email        | Text
+mobile       | Number
+sex          | Single choice
+birthdate    | Date
+address      | Text
+postalcode   | Number
+city         | Text
+Country      | Single choice
+Password     | Text
+Reference    | Text
+
+The Format determines what kind of data a field can hold, and how input is presented.
+
+The following formats are available:
+
+Name         | Description                        | Input                   
+------------ | -----------------------------------|----------------------------------------------
+text         | Text                               | A string with a maximum length of 255 characters.
+number       | Number                             | An integer
+date         | Date                               | An ISO 8601 date (YYYY-MM-DD) 
+boolean      | Yes/No (Checkbox)                  | An integer which can only by 1 or 0.
+choice       | Single choice                      | An integer representing the id of an option
+multi        | Multiple choice                    | An array of integers representing options
+
+#### Field parameters
+
+Name         | Description                   
+------------ | -----------------------------
+type         | Field type. Can be "fixed" or "custom" 
+id           | Id is optional can only be used if type is "custom"  
+name         | Name of the field. When type is "fixed" this must match one of the Fixed field names. 
+fallback     | Field fallback. Default value, if field left empty this will be set. 
+format       | Field format. Only required for custom fields. 
+label        | Field label. Only for custom fields and defaults to name if not provided. 
+options      | An array of options. Only for custom fields with format "choice" or "multi". Each option should specify a label. For example `options[0][label]=First&options[1][label]=Second` can also specify with id to change label on specific option.
+
+
+<a name="edit"></a>
+## Edit a list
+
+Updates an existing list.
+
+	Patch /lists/:id
+
+### Parameters
+
+Note that this method overrides and creates fields. 
+
+Existing custom fields and options can be provide an id. (Can be retrieved from get single list method).
+fields and options specified with an existing id will be overwritten.
+
+### Response
+
+Status: 200 OK
+
+    {
+        "id": 1,
+        "name": "Customers",
+        "fields": {
+            "firstname": {
+                "id": 1,
+                "type": "fixed",
+                "type_id": 1,
+                "format": "text",
+                "name": "firstname",
+                "label": "First Name"
+            },
+            "lastname": {
+                "id": 2,
+                "type": "fixed",
+                "type_id": 2,
+                "format": "text",
+                "name": "lastname",
+                "label": "Last Name"
+            },
+            "email": {
+                "id": 3,
+                "type": "fixed",
+                "type_id": 3,
+                "format": "text",
+                "name": "email",
+                "label": "E-mail"
+            },
+            "interests": {
+                "id": 4,
+                "type": "custom",
+                "type_id": 18,
+                "format": "multi",
+                "name": "interests",
+                "label": "Interests",
+                "options": {
+                     7: "Music",
+                     8: "Books",
+                     9: "Movies"
+                     10: "Travel",
+                     11: "Sports",
+                     12: "Cooking",
+                     13: "Shopping"
+                }
+            }
+        }
+    }
+
+### Error response
+
+List not found
+Status 404 list not found
+
+<pre><code>{"error": "What went wrong."}}</code></pre>

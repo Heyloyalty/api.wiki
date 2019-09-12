@@ -218,7 +218,7 @@ Updates an existing list.
 
 This method accepts the same parameters as when creating a list, with a few additions.
 
-Note that this method overrides all fields. Existing fields not specified in the fields parameter will be deleted.
+Note that this method overrides all fields. Existing fields not specified in the fields parameter will be deleted. see [Patch](https://github.com/Heyloyalty/api/wiki/Lists-v2#edit) to avoid deleting not specified fields 
 
 Existing custom fields and options must also provide an id. (Can be retrieved from get single list method).
 

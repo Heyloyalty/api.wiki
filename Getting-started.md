@@ -57,7 +57,7 @@ The example shows how the headers are generated for the API server. The code sni
 
 ## Code example
 
-This example shows how to get members from a list in PHP. It uses the Guzzle client version 3.8. Read the Guzzle documentation <a href="http://guzzle.readthedocs.org/en/latest/index.html">here</a>
+This example shows how to get members from a list in PHP. It uses the Guzzle client version 3.8. Read the Guzzle documentation <a href="http://guzzle.readthedocs.org/en/latest/index.html">here</a>.
 
 	<?php
 	
@@ -84,7 +84,7 @@ To achieve access to our API with .NET, the following is an example which can gr
 
 
 
-	using System;
+    using System;
     using System.Collections;
     using System.Collections.Generic;
     using System.Net.Http;

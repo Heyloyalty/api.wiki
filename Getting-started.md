@@ -40,6 +40,7 @@ One of our developers have made a <a href="https://github.com/SkouRene/HL-phpcli
 The example shows how the headers are generated for the API server. The code snippet does not use any external libraries, which allows it to be used as _php -f script.php_ for rapid generation of headers.
 
 	<?php
+	
 	define('API_KEY', 'xxxxxxxx');
 	define('API_SECRET', 'xxxxxxxxxxxxxxxxxx');
 

@@ -37,7 +37,7 @@ Example of how to generate a request signature:
 
 One of our developers have made a <a href="https://github.com/SkouRene/HL-phpclient">phpclient</a>
 ## Header generation
-The example shows how the headers are generated for the API server. The code snippet does not use any external libraries, which allows it to be used as _php -f script.php_ for rapid generation of headers.
+The example shows how the headers are generated for the API server. The code snippet does not use any external libraries, which allows it to be used as `php -f script.php` for rapid generation of headers.
 
 	<?php
 	

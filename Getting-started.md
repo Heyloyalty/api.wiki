@@ -80,9 +80,7 @@ This example shows how to get members from a list in PHP. It uses the Guzzle cli
 
 ## Note about .NET (C#)
 
-To achieve access to our API with .NET, the following is an example which can grant you access
-
-
+To achieve access to our API with .NET, the following is an example which can grant you access.
 
     using System;
     using System.Collections;
@@ -105,7 +103,6 @@ To achieve access to our API with .NET, the following is an example which can gr
          *  Install-Package Microsoft.AspNet.WebApi.Client
          * 
          */
-    
         class Program
         {
             static void Main(string[] args)

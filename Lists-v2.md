@@ -70,7 +70,7 @@ options      | An array of options. Only for custom fields with format "choice" 
 
 Updates an existing list.
 
-	Patch /lists/:id
+	Patch v2/lists/:id
 
 ### Parameters
 

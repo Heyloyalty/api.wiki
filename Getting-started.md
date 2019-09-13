@@ -60,6 +60,7 @@ The example shows how the headers are generated for the API server. The code sni
 This example shows how to get members from a list in PHP. It uses the Guzzle client version 3.8. Read the Guzzle documentation <a href="http://guzzle.readthedocs.org/en/latest/index.html">here</a>
 
 	<?php
+	
 	use Guzzle\Http\Client;
 	
 	define('API_KEY', 'xxxxxxxxxxxxxxxxxxx');

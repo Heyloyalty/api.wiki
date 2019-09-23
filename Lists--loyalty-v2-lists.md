@@ -81,6 +81,12 @@ Note that this method overrides and creates fields. Add the field id as the firs
 Existing custom fields and options can be provide an id. (Can be retrieved from get single list method).
 fields and options specified with an existing id will be overwritten.
 
+Note: when updating multi or choice fields. If you want to update the options within the field, you need to add the option id as well `&field[0][options][0][id]=804`
+
+### example
+
+	?fields[0][id]=1234&fields[0][type]=custom&fields[0][format]=choice&fields[0][name]=shoesize&fields[0][label]=shoe size&fields[0][options][0][id]=803&fields[0][options][0][label]=size 40&fields[0][options][0][id]=804&fields[0][options][1][label]=size 41&fields[0][options][0][id]=805&fields[0][options][2][label]=size 42
+
 ### Response
 
 Status: 200 OK

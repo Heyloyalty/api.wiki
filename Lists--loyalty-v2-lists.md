@@ -75,6 +75,7 @@ Updates an existing list.
 ### Parameters
 
 Note that this method overrides and creates fields. Add the field id as the first parameter:
+
 `?fields[0][id]=1234`
 
 Existing custom fields and options can be provide an id. (Can be retrieved from get single list method).

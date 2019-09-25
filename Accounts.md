@@ -11,6 +11,7 @@ When issuing calls to the Heyloyalty Partner API you will be able to manage your
 * [Create an account](#create)
 * [Edit an account](#edit)
 * [Delete an account](#delete)
+* [Heypush feature on an account](#heypush)
 
 <a name="accounts"></a>
 ## Get accounts
@@ -231,3 +232,60 @@ The method does not return anything on success
 
 <b>Account don't excist</b><br/>
 Status 404 account not found
+
+<a name="heypush"></a>
+## Heypush feature on an account
+Does account have heypush / adds heypush / removes heypush
+
+<pre><code> GET /accounts/:id/heypush </code></pre>
+
+### Parameters
+This method takes no parameters
+
+### Example
+Checks if an account with 1 as id has heypush.
+
+<pre><code>https://api.heyloyalty.com/reseller/accounts/1/heypush</code></pre>
+
+### Response
+Status 200 ok
+
+<pre><code>"Account has webpush"</code></pre>
+
+### Error response
+
+Status 404 ok
+
+<pre><code>"No webpush active on account"</code></pre>
+
+
+<pre><code> POST /accounts/:id/heypush </code></pre>
+
+### Parameters
+This method takes no parameters
+
+### Example
+Adds heypush to an account with 1 as id.
+
+<pre><code>https://api.heyloyalty.com/reseller/accounts/1/heypush</code></pre>
+
+### Response
+Status 200 ok
+
+The method does not return anything on success
+
+
+<pre><code> DELETE /accounts/:id/heypush </code></pre>
+
+### Parameters
+This method takes no parameters
+
+### Example
+Deletes heypush on an account with 1 as id.
+
+<pre><code>https://api.heyloyalty.com/reseller/accounts/1/heypush</code></pre>
+
+### Response
+Status 200 ok
+
+The method does not return anything on success

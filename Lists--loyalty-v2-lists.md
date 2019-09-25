@@ -92,51 +92,79 @@ Note: when updating multi or choice fields. If you want to update the options wi
 Status: 200 OK
 
     {
-        "id": 1,
+        "id": 2,
         "name": "Customers",
-        "fields": {
-            "firstname": {
+        "fields": [
+            {
                 "id": 1,
-                "type": "fixed",
-                "type_id": 1,
-                "format": "text",
-                "name": "firstname",
-                "label": "First Name"
+                "list_id": 2,
+                "field_type_id": 1,
+                "name": null,
+                "label": null,
+                "type": {
+                    "id": 1,
+                    "type": "fixed",
+                    "name": "firstname",
+                    "datatype": "text"
+                },
+                "options": []
             },
-            "lastname": {
+            {
                 "id": 2,
-                "type": "fixed",
-                "type_id": 2,
-                "format": "text",
-                "name": "lastname",
-                "label": "Last Name"
+                "list_id": 2,
+                "field_type_id": 3,
+                "name": null,
+                "label": null,
+                "type": {
+                    "id": 3,
+                    "type": "fixed",
+                    "name": "email",
+                    "datatype": "text"
+                },
+                "options": []
             },
-            "email": {
+            {
                 "id": 3,
-                "type": "fixed",
-                "type_id": 3,
-                "format": "text",
-                "name": "email",
-                "label": "E-mail"
+                "list_id": 2,
+                "field_type_id": 13,
+                "name": "tester",
+                "label": "tester",
+                "type": {
+                    "id": 13,
+                    "type": "custom",
+                    "name": "custom_text",
+                    "datatype": "text"
+                },
+                "options": []
             },
-            "interests": {
+            {
                 "id": 4,
-                "type": "custom",
-                "type_id": 18,
-                "format": "multi",
-                "name": "interests",
-                "label": "Interests",
-                "options": {
-                     7: "Music",
-                     8: "Books",
-                     9: "Movies"
-                     10: "Travel",
-                     11: "Sports",
-                     12: "Cooking",
-                     13: "Shopping"
-                }
+                "list_id": 2,
+                "field_type_id": 17,
+                "name": "customTest",
+                "label": "customTest",
+                "type": {
+                    "id": 17,
+                    "type": "custom",
+                    "name": "custom_choice",
+                    "datatype": "choice"
+                },
+                "options": [
+                    {
+                        "id": 5,
+                        "field_id": 17,
+                        "order": 1,
+                        "value": "test"
+                    },
+                    {
+                        "id": 6,
+                        "field_id": 17,
+                        "order": 2,
+                        "value": "test2"
+                    }
+                ]
             }
-        }
+        ]
     }
 
 ### Error response

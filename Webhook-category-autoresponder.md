@@ -8,30 +8,14 @@ Before you can get started sending different type of transactional emails with H
 This can either be done through the frontend or through an api call.
 
 ### Via GUI:
-Go to lists page and select "edit list" inside the edit list chose "Business intelligence" and select "heyloyalty" this should fill in a api key and a user id. Fill in any other data you might want and click "save".
-Settings should look as below:
+Go to "listeintegrationer" and choose "Opsæt Webhook" in the "skræddersyede triggers" feature tab.
+On the next page, 2 fields are required: Please define:
+* Liste: The list you want to use
+* Billed Format: The view of product feed images (if not important leave as default)
 
-![BI settings](	https://zumotools.s3.amazonaws.com/LM%2Fc51ce410c124a10e0db5e4b97fc2af39%2Fec18ebbae753a1dde3b63d4389643c2c.png)
 
-### Via API:
-The settings for the API endpoint is:
+![BI settings](	https://zumotools.s3.amazonaws.com/LM%2Fb313ba040d06ef01a187e5dee391739d%2F7707f0c797fd891749b746719c91adde.png)
 
-| Setting | Value |
-| --- | --- |
-| Enabled | 1 |
-| raptor_user | heyloyalty |
-| raptor_apikey | e2091d99-057a-45b9-12re-aa820e466fa0 |
-| aspect_ratio | portrait/landscape |
-| send_type| product|
-
-Endpoint `PUT /loyalty/v1/lists/{id}/bi`
-Formatting: Urlencoded
-
-### CURL example:
-
-**Note: Example are missing authentication header **
-
-`PUT https://api.heyloyalty.com/loyalty/v1/lists/{id}/options/bi?enabled=1&raptor_user=heyloyalty&raptor_apikey=e2091d99-057a-45b9-12re-aa820e466fa0&aspect_ratio=portrait&send_type=product`
 
 ## Setting up the autoresponders:
 With the list set up and ready we need to create one or more autoresponders to be used for sending the emails. 

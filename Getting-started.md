@@ -85,6 +85,7 @@ To achieve access to our API with .NET, the following is an example which can gr
     using System;
     using System.Collections;
     using System.Collections.Generic;
+    using System.Text;
     using System.Net.Http;
     using System.Net.Http.Headers;
     using System.Security.Cryptography;
@@ -113,64 +114,56 @@ To achieve access to our API with .NET, the following is an example which can gr
             //create an asynchronous task
             static async Task RunAsync()
             {
-                //instantiating httpclient, "using" takes care off disposal process.
-                using (var client = new HttpClient())
+                /**
+                 * Heyloyalty user api settings
+                 */
+                var apiKey = ""; //input your apikey found on your Heyloyalty account
+                var apiSecret = ""; //input your apisecret found on your Heyloyalty account
+                var apiUrl = "https://api.heyloyalty.com/loyalty/v1/";
+    
+                /**
+                 * Heyloyalty partner api settings
+                 * Change isPartner to true to use the partner api
+                 */
+                var isPartner = false;
+    
+                var partnerApiKey = ""; //this key needs to be given to you by Heyloyalty
+                var partnerApiSecret = ""; //this secert needs to be given to you by Heyloyalty
+                var partnerApiUrl = "reseller/";
+                 
+                //if partner variable is set to true, use the partner api settings
+                if(isPartner)
                 {
-                    /**
-                     * Heyloyalty user api settings
-                     */
-                    var apiKey = ""; //input your apikey found on your Heyloyalty account
-                    var apiSecret = ""; //input your apisecret found on your Heyloyalty account
-                    var apiUrl = "loyalty/v1/";
-    
-                    /**
-                     * Heyloyalty partner api settings
-                     * Change isPartner to true to use the partner api
-                     */
-                    var isPartner = false;
-    
-                    var partnerApiKey = ""; //this key needs to be given to you by Heyloyalty
-                    var partnerApiSecret = ""; //this secert needs to be given to you by Heyloyalty
-                    var partnerApiUrl = "reseller/";
-                    
-                    //if partner variable is set to true, use the partner api settings
-                    if(isPartner)
-                    {
-                        apiKey = partnerApiKey;
-                        apiSecret = partnerApiSecret;
-                        apiUrl = partnerApiUrl;
-                    }
-    
-                    var timeStamp = DateTime.Now.ToString("R");
-    
-                    var hmacsha256 = new HMACSHA256(System.Text.Encoding.UTF8.GetBytes(apiSecret));
-                    hmacsha256.ComputeHash(System.Text.Encoding.UTF8.GetBytes(timeStamp.ToString()));
-    
-                    var hashstring = BitConverter.ToString(hmacsha256.Hash).Replace("-", "").ToLower();
-                    var requestSignature = Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes(hashstring));
-    
-                    var authorizationString = Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes(apiKey + ":" + requestSignature));
-    
-                    client.BaseAddress = new Uri("https://api.heyloyalty.com/");
-                    client.DefaultRequestHeaders.Accept.Clear();
-                    client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Basic", authorizationString);
-                    client.DefaultRequestHeaders.Add("X-Request-Timestamp",timeStamp);
-                    client.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
-    
-                    // HTTP GET
-                    HttpResponseMessage response = await client.GetAsync(apiUrl+"lists");
-                    if (response.IsSuccessStatusCode)
-                    {
-                        //Heyloyalty are returning an json array.
-                        ArrayList list = await response.Content.ReadAsAsync<ArrayList>();
-                        
-                        /**
-                        * Here we are writing out our first object, but could handle it the way you want.
-                        */
-                        Console.WriteLine(list[0]);
-                    }
-                    
+                    apiKey = partnerApiKey;
+                    apiSecret = partnerApiSecret;
+                    apiUrl = partnerApiUrl;
                 }
+    
+                //Generate authentication headers:
+                var timeStamp = DateTime.Now.ToString("R");
+                var hmacsha256 = new HMACSHA256(System.Text.Encoding.UTF8.GetBytes(apiSecret));
+                hmacsha256.ComputeHash(System.Text.Encoding.UTF8.GetBytes(timeStamp.ToString()));
+                var hashstring = BitConverter.ToString(hmacsha256.Hash).Replace("-", "").ToLower();
+                var requestSignature = Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes(hashstring));
+                var authorizationString = Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes(apiKey + ":" + requestSignature));
+
+                var client = new HttpClient();
+                client.DefaultRequestHeaders.Add("X-Request-Timestamp", timeStamp);
+                client.DefaultRequestHeaders.Add("Authorization", "Basic " + authorizationString);
+                client.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+    
+                // HTTP GET
+                HttpResponseMessage response = await client.GetAsync(url+"lists");
+                if (response.IsSuccessStatusCode)
+                {
+                    //Heyloyalty are returning an json array.
+                    ArrayList list = await response.Content.ReadAsAsync<ArrayList>();
+                    
+                    /**
+                     * Here we are writing out our first object, but could handle it the way you want.
+                     */
+                    Console.WriteLine(list[0]);
+                }    
             }
         }
     }

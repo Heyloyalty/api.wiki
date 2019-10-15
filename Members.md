@@ -371,7 +371,7 @@ Name					| Example
 fields_selected			| [firstname,lastname,mobile,points,date_last_payment]
 date_format				| d-m-Y
 skip_header_line		| 1
-trigger_autoresponder	| 0
+trigger_autoresponder	| 1
 trigger_optin		| 1
 handle_existing			| update
 duplicate_field			| email
@@ -380,9 +380,11 @@ delimiter                       | , ; | :
 
 Full POST for fields would look like this:
 
-	fields_selected[]=firstname&fields_selected[]=lastname&fields_selected[]=email&fields_selected[]=mobile&fields_selected[]=points&fields_selected[]=date_last_payment&date_format=Y-m-d&skip_header_line=1&trigger_autoresponder=0&trigger_optin=1&handle_existing=update&duplicate_field=email&sendErrorsTo=support@heyloyalty.com
+	fields_selected[]=firstname&fields_selected[]=lastname&fields_selected[]=email&fields_selected[]=mobile&fields_selected[]=points&fields_selected[]=date_last_payment&date_format=Y-m-d&skip_header_line=1&trigger_autoresponder=1&trigger_optin=1&handle_existing=update&duplicate_field=email&sendErrorsTo=support@heyloyalty.com
 
 Now the last thing is to add POST file as text/csv
+
+NOTE: If you want your automations to trigger but skip the opt-in from certain imports, you need to define "trigger_autoresponder" as 1 and "trigger_optin" as 0. This will create the new members without asking them to opt-in.
 
 ### Response
 

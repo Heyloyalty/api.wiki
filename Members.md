@@ -256,8 +256,7 @@ Status 400 bad request
 
 _NB: Make sure to allow the API to respond, when creating members, otherwise you may accidentally create the same member, before the API can return on events._
 
-_NB: If you use opt-in on your list and wish to skip the opt-in automation and create the member as an active member instead of a temporary member, you will soon be able to use the key "skipOptIn" with the value "1". Sending a member, with this value will set the member as active and skip the temporary status and the automation set in place for opting in.
-To use the "skipOptin", you also need to define "trigger_optin" as 1 in parameters._
+_NB: If you use opt-in on your list and wish to skip the opt-in automation and create the member as an active member instead of a temporary member, you will soon be able to use the key "skipOptIn" with the value "1". Sending a member, with this value will set the member as active and skip the temporary status and the automation set in place for opting in._
 
 <a name="edit"></a>
 ## Edit a member

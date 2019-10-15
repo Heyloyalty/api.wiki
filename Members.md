@@ -34,7 +34,7 @@ Lists the members of a list.
 Name         | Description                   | Default
 ------------ | ----------------------------- | -------
 page         | The page set to recieve       | 1
-perpage      | The number of members per page | 50
+perpage      | The number of members per page. Maximum perpage is 5.000 | 50
 orderby      | The name of the field to order by | created_at
 order        | The order direction. Ascending: 1, Descending: -1. | 1
 filter       | See filtering. |

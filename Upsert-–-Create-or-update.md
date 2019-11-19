@@ -34,7 +34,7 @@ Below is a POST call made to a specific list
 
 
 
-In the above example, the email will be used as the unique identifier to update the member with cst@heyloyalty.com as his email. If no such member exist, it will be created.
+In the above example, the email will be used as the unique identifier to update the member with cst@heyloyalty.com as his email. If no such member exist, it will be created. The POST should be sent as raw JSON.
 
 ### Response on create
 	{

@@ -332,6 +332,8 @@ Status 404 not found
 Make sure, not to update unsubscribed members. This will change the information originally given by the subscriber. This is not adviced.
 If the subscriber wishes to resubscribe, you should create a new member.
 
+Sending a delete event to an already unsubscribe (deleted) member, will anonymize his data permanently.
+
 
 <a name="import"></a>
 ## Import members

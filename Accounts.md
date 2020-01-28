@@ -254,7 +254,7 @@ Status 200 ok
 
 ### Error response
 
-Status 404 ok
+Status 404 not found
 
 <pre><code>"No webpush active on account"</code></pre>
 

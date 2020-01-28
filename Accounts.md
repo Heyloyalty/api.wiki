@@ -224,7 +224,7 @@ Deletes an account with 1 as id.
 <pre><code>https://api.heyloyalty.com/reseller/accounts/1</code></pre>
 
 ### Response
-Status 204 on content
+Status 204 no content
 
 The method does not return anything on success
 

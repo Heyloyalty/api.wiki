@@ -4,6 +4,7 @@
 * [Create a member](#create)
 * [Edit a member](#edit)
 * [Delete a member](#delete)
+* [Delete multiple members on account](#delete_multiple)
 * [Import members](#import)
 
 <a name="Types"></a>
@@ -327,6 +328,46 @@ Status 404 list not found
 
 <b>Member not found</b><br/>
 Status 404 not found
+
+<a name="delete_multiple"></a>
+## Delete multiple instances of a member
+
+Deletes a member on one or more lists.
+**Note this function uses the v2 endpoint**
+
+	DELETE loyalty/v2/lists/members/byfield
+
+To delete members using this function, you need to add a raw json body.
+
+**Example**
+
+
+	{
+		"field": "email",
+		"value": "cst@heyloyalty.com,
+		"lists": [1]
+	}
+
+
+
+
+* "field" can be either "email" og "mobile" 
+* "value" is what you wish to search for and delete.
+* "lists" is an optional array. If defined in the respons, you need to define each lists you wish to delete the member from. If "lists" is not defined (not send in your request) we will look at every list on your account.
+
+### Response
+
+Status: 200 
+
+Responsbody:
+
+
+	[
+		{
+			"list_id": 1,
+			"member_id": "12345678-1234-1234-1234-123456787654",
+		}
+	]
 
 ### Note
 Make sure, not to update unsubscribed members. This will change the information originally given by the subscriber. This is not adviced.

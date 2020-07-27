@@ -137,10 +137,27 @@ The method takes no parameters.
 Status: 200 OK
 
 	{
-    "id": "51a4b7f4edf288f9140000ab",
-    "status": "active",
+    "id": "a0d02a94-33b1-4879-bc6f-9c7388181b2d",
+    "status": {
+        "status": "active",
+        "email": null,
+        "mobile": null
+    },
+    "opt_in": null,
+    "opt_in_date": null,
+    "created_from": {
+        "type": "api"
+    },
+    "updated_from": [],
+    "open_rate": 0,
+    "click_rate": 0,
     "fields": {
         "firstname": {
+            "required_in_shop": null,
+            "visible_in_shop": 1,
+            "order": null,
+            "lock": "",
+            "fallback": null,
             "type": "fixed",
             "format": "text",
             "name": "firstname",
@@ -148,6 +165,11 @@ Status: 200 OK
             "value": "Jane"
         },
         "lastname": {
+            "required_in_shop": null,
+            "visible_in_shop": 1,
+            "order": null,
+            "lock": "",
+            "fallback": null,
             "type": "fixed",
             "format": "text",
             "name": "lastname",
@@ -155,39 +177,23 @@ Status: 200 OK
             "value": "Doe"
         },
         "email": {
+            "required_in_shop": null,
+            "visible_in_shop": 1,
+            "order": null,
+            "lock": "",
+            "fallback": null,
             "type": "fixed",
             "format": "text",
             "name": "email",
             "label": "E-mail",
             "value": "jane@doe.com"
         },
-        "interests": {
-            "type": "custom",
-            "format": "multi",
-            "name": "interests",
-            "label": "Interests",
-            "options": {
-                "7": "Music",
-                "8": "Books",
-                "9": "Movies",
-                "10": "Travel",
-                "11": "Sports",
-                "12": "Cooking",
-                "13": "Shopping"
-            },
-            "value": [
-                7,
-                8,
-                13
-            ]
-        }
-        },
         "sex": {
             "required_in_shop": null,
             "visible_in_shop": 1,
             "order": null,
             "lock": "",
-            "fallback": "",
+            "fallback": null,
             "type": "fixed",
             "format": "choice",
             "name": "sex",
@@ -197,11 +203,47 @@ Status: 200 OK
                 "2": "Female"
             },
             "value": 2
+        },
+        "interests": {
+            "required_in_shop": null,
+            "visible_in_shop": 1,
+            "order": 0,
+            "lock": "",
+            "fallback": null,
+            "type": "custom",
+            "format": "multi",
+            "name": "interests",
+            "label": "interests",
+            "options": {
+                "1": "Music",
+                "2": "Books",
+                "3": "Movies",
+                "4": "Gaming",
+                "5": "Travel",
+                "6": "Sports",
+                "7": "Cooking",
+                "8": "Shopping",
+                "9": "Art & Design"
+            },
+            "value": [
+                1,
+                2,
+                6,
+                7,
+                9
+            ]
         }
     },
-    "created_at": "2012-04-22 02:17:06",
-    "updated_at": "2012-04-22 02:17:06"
-	}
+    "system_fields": [],
+    "created_at": "2020-07-27 13:09:08",
+    "updated_at": "2020-07-27 13:09:08",
+    "unsubscribed_at": "2020-07-27 13:09:08",
+    "deleted_from": null,
+    "reference_from": null,
+    "moved_at": null,
+    "moved_from": null,
+    "vouchers": null
+}
 ### Error response
 
 <b>List not found</b><br/>

@@ -79,40 +79,74 @@ Filters are case insensitive.
 
 Status: 200 OK
 
-	"page": 1,
+
+	{
+    "page": 1,
     "per_page": 50,
-    "total": 276,
+    "total": 2020,
     "members": [
         {
-            "id": "51a4b7f4edf288f9140000ab",
-            "status": "active",
+            "id": "a0d02a94-33b1-4879-bc6f-9c7388181b2d",
+            "status": {
+                "status": "active",
+                "email": null,
+                "mobile": null
+            },
+            "opt_in": null,
+            "opt_in_date": null,
             "sent_mail": 0,
             "sent_sms": 0,
+            "sent_push": null,
+            "open_count": 0,
+            "open_count_push": null,
             "open_rate": 0,
-            "created_at": "2012-04-22 02:17:06",
-            "updated_at": "2012-04-22 02:17:06",
-            "firstname": "John",
+            "click_count": 0,
+            "click_rate": 0,
+            "imported": false,
+            "created_at": "2020-07-27 13:09:08",
+            "updated_at": "2020-07-27 13:17:10",
+            "created_by": "",
+            "deleted_from": null,
+            "inSegment": true,
+            "birthdate": "1992-08-22 00:00:00",
             "lastname": "Doe",
-            "email": "john@doe.com",
-            "country": {
-                "id": 165,
-                "value": "Norway"
+            "sex": {
+                "value": "Kvinde",
+                "id": 2
             },
-            "age_group": {
-                "id": 5,
-                "value": "51 - 60"
-            },
+            "firstname": "Jane",
+            "email": "jane@doe.com",
             "interests": [
                 {
-                    "id": 13,
-                    "value": "Music"
+                    "value": "Music",
+                    "id": 1
                 },
                 {
-                    "id": 15,
-                    "value": "Sports"
+                    "value": "Books",
+                    "id": 2
+                },
+                {
+                    "value": "Sports",
+                    "id": 6
+                },
+                {
+                    "value": "Cooking",
+                    "id": 6
+                },
+                {
+                    "value": "Art & Design",
+                    "id": 9
                 }
-            ]
-        }, ...
+            ],
+            "country": {
+                "value": "Danmark",
+                "id": 53
+            }
+        },
+        ...
+    ]
+	}
+
 <br/><b>No members</b><br/>
 Status 200 ok <br/>
 <pre><code>{"page": 1,"per_page": 50,"total": 0,"members": [] }</code></pre>
@@ -243,7 +277,8 @@ Status: 200 OK
     "moved_at": null,
     "moved_from": null,
     "vouchers": null
-}
+	}
+
 ### Error response
 
 <b>List not found</b><br/>

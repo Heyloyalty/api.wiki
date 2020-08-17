@@ -35,9 +35,9 @@ birthdate    | Date
 address      | Text
 postalcode   | Number
 city         | Text
-Country      | Single choice
-Password     | Text
-Reference    | Text
+country      | Single choice
+password     | Text
+reference    | Text
 
 The Format determines what kind of data a field can hold, and how input is presented.
 

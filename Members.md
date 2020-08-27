@@ -465,7 +465,7 @@ Import adds or updates members in bulk
 Name			| Description                   | Default
 ---------------	| ----------------------------- | -------
 fields_selected	| Array of fields that import file contains, should correspond to list fields | Needs at least mobile or email
-date_format		| Date format for all dates included in import file. Dateformat is set as d-m-Y, example 21-10-1995	| d-m-Y
+date_format		| Date format for all dates included in import file. Dateformat should be d-m-Y, example 21-10-1995	| d-m-Y
 skip_header_line | Whether or not the import file has a header line, meaning to skip the first line in import file | 1 or 0
 trigger_autoresponder | Should autoresponders be triggered when importing members | 1 or 0
 trigger_optin | Should the opt-in automation be triggered when importing members | 1 or 0

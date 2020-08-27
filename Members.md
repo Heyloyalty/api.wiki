@@ -469,7 +469,7 @@ date_format		| Date format for all dates included in import file	| d-m-Y
 skip_header_line | Whether or not the import file has a header line, meaning to skip the first line in import file | 1 or 0
 trigger_autoresponder | Should autoresponders be triggered when importing members | 1 or 0
 trigger_optin | Should the opt-in automation be triggered when importing members | 1 or 0
-handle_existing | How to update imported members, if member already exists in list, update or ignore the specific member | update or ignore
+handle_existing | How to update imported members, if member already exists in list (decided by "duplicate_field"). Options are: update (create new member  or update if member exists), updateOnly (does not create new member, only updates existing) or ignore (ignores existing members only creates new) | update, updateOnly or ignore
 empty_field | Should existing data be deleted if not included in importfile. Default is set to delete data | 1 or 0
 duplicate_field | Which list field is recognized as duplicate | Can be any list field, normally email or mobile
 sendErrorsTo | Which email to send import errors to | Any valid email

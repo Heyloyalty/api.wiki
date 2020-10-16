@@ -70,6 +70,8 @@ lte   | Less than or equal to     | number, date
 in    | In                        | single choice, multiple choice
 nin   | Not in                    | single choice, multiple choice
 ina   | In all                    | multiple choice
+ie    | Is empty                  | text, number, date, boolean, single choice, multiple choice
+nie   | Not is empty              | text, number, date, boolean, single choice, multiple choice
 
 When filtering a choice field, the id of the targetet options(s) should be used.
 

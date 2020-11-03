@@ -1,4 +1,5 @@
 * [Edit a list](#edit)
+* [Delete a single custom field](#delete a single custom field)
 
 ## List lists
 
@@ -173,3 +174,13 @@ List not found
 Status 404 list not found
 
 <pre><code>{"error": "What went wrong."}}</code></pre>
+
+
+<a name="delete a single custom field"></a>
+## Delete a single custom field
+
+Deleting a single custom field can be done, simply by calling our v2 endpoint, as a DELETE, adding the field ID parameter, with the id as the value
+
+### example
+
+	?fields[0][id]=1234

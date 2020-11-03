@@ -9,6 +9,9 @@ Gets information about a single list check documentation for v1.
 
 Creates a new list check documentation for v1.
 
+
+NOTE: endpoint for v2 is: /loyalty/v2
+
 ### Parameters
 
 Name         | Description                                                                                   | Required 

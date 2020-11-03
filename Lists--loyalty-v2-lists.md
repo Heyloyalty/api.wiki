@@ -176,7 +176,7 @@ Status 404 list not found
 <pre><code>{"error": "What went wrong."}}</code></pre>
 
 
-<a name="#delete_single_field"></a>
+<a name="delete_single_field"></a>
 ## Delete a single custom field
 
 Deleting a single custom field can be done, simply by calling our v2 endpoint, as a DELETE, adding the field ID parameter, with the id as the value

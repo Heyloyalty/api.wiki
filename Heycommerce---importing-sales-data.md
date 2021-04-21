@@ -1,6 +1,6 @@
 The endpoint used for importing is
 
-https://bi.heyloyalty.com/api/booking/import/[id]
+	https://bi.heyloyalty.com/api/booking/import/[id]
 
 where [id] is the specific trackingID found within your account below the Heycommerce integration.
 The authentication used for the endpoint is the same used to authenticate towards an account.
@@ -10,12 +10,6 @@ The authentication used for the endpoint is the same used to authenticate toward
 * [Full list of fields for importfile](#fields)
 
 <a name="settings"></a>
-## Setting Parameters
-
-Lists productfeed mapping from an productfeed id.
-
-	GET /integrations/productfeed-mapping/{id}
-	
 ### Parameters
 Name         | Description                                      | Type      | Required                                        
 ------------ | -------------------------------------------------|-----------|----------

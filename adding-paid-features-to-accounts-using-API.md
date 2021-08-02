@@ -47,6 +47,7 @@ Response: 200 OK JSON:
 If given wrong featureId:
 
 Errors: 
+
 `400 Bad Request: "Invalid id specified"`
 
 
@@ -63,8 +64,11 @@ JSON Body:
 `Response: 204 OK empty response`
 
 Errors:
+
 `400 Bad Request: "Invalid id specified"`
+
 `400 Bad Request: "Invalid feature specified"`
+
 `400 Bad Request: "Paid feature already connected to this account"`
 
 
@@ -82,6 +86,7 @@ GET reseller/paidfeatures/listAccounts/{featureId}
 </code></pre>
 
 Errors:
+
 `400 Bad Request: "Invalid feature specified"`
 
 
@@ -92,5 +97,7 @@ DELETE reseller/paidfeatures/{featureId}/{accountId}
 Response 204 OK empty response
 
 Errors:
+
 `400 Bad Request: "Invalid id specified"`
+
 `400 Bad Request: "Invalid feature specified"`

@@ -44,7 +44,7 @@ Response: 200 OK JSON:
 
 If given wrong featureId:
 
-´Error: 400 Bad Request: "Invalid id specified"´
+`Error: 400 Bad Request: "Invalid id specified"`
 
 Assign paid feature to account
 POST /reseller/paidfeatures/assign

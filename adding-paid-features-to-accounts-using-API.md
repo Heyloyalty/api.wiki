@@ -4,7 +4,9 @@ It's meant to let you add "paid features" to an existing account, which you're t
 Endpoints:
 
 List paid features currently available
+
 GET /reseller/paidfeatures
+
 Response: 200 OK JSON:
 
 <pre><code>
@@ -20,9 +22,14 @@ Response: 200 OK JSON:
 ]
 </code></pre>
 
+
 List paid features on account
+
 GET /reseller/paidfeatures/account/{accountId}
+
 Response: 200 OK JSON:
+
+<pre><code>
 [
 {
 "id": 1,
@@ -33,8 +40,11 @@ Response: 200 OK JSON:
 "name": "AwesomeFeature2"
 }
 ]
+</code></pre>
 
-Error: 400 Bad Request: "Invalid id specified"
+If given wrong featureId:
+
+'Error: 400 Bad Request: "Invalid id specified"'
 
 Assign paid feature to account
 POST /reseller/paidfeatures/assign

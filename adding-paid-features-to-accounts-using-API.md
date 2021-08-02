@@ -6,16 +6,19 @@ Endpoints:
 List paid features currently available
 GET /reseller/paidfeatures
 Response: 200 OK JSON:
-`[`
-`{`
-`"name": "ThisIsAFeature",`
-`"id": 1`
-`},`
-`{`
-`"name": "ThisIsAnotherFeature",`
-`"id": 8`
-`}`
-`]`
+
+<pre><code>
+[
+{
+"name": "ThisIsAFeature",
+"id": 1
+},
+{
+"name": "ThisIsAnotherFeature",
+"id": 8
+}
+]
+</code></pre>
 
 List paid features on account
 GET /reseller/paidfeatures/account/{accountId}

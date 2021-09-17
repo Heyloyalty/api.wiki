@@ -20,9 +20,8 @@ You need a Heyloyalty account, if you don't have one you can <a href="http://hey
 
 When issuing calls to the API, credentials must be provided using HTTP Basic Authentication, with username being the API-key, and the password being a request signature. (see below).
 
-Every call to the API must also contain the HTTP header X-Request-Timestamp. The value should be a RFC 1123 representation of the current date/time.
-
-	X-Request-Timestamp: Fri, 24 May 2013 13:16:26 GMT
+Every call to the API must also contain the HTTP header X-Request-Timestamp. The value should be a RFC 1123 representation of the current date/time.from datetime import datetime
+import hashlib
 	
 ### Request signature
 
@@ -76,6 +75,8 @@ This example shows how to get members from a list in PHP. It uses the Guzzle cli
 	$response = $request->send()->json();
 	
 	var_dump($response);
+
+
 
 
 ## Note about .NET (C#)
@@ -168,4 +169,25 @@ To achieve access to our API with .NET, the following is an example which can gr
         }
     }
 	
+## Note about Python
+This is the python equivalent to the php line shown above **base64_encode(hash_hmac('sha256', 'Fri, 24 May 2013 13:16:26 GMT', 'API_SECRET'))**
+
+    from datetime import datetime    
+    import hashlib
+    import hmac
+    import base64
+    
+    now =  datetime.now() #current time
+    timestamp = now.strftime("%a, %d %b %Y %H:%M:%S GMT")  #RFC 1123 format
+    secret_key = "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" #replace with API secret from account
+    
+    byte_key = bytes(secret_key, 'UTF-8')
+    stamp = timestamp.encode()
+    
+    hmac_value = hmac.new(byte_key, stamp, hashlib.sha256).hexdigest()
+    hmac_value = hmac_value.encode('ascii')
+    encoded = base64.b64encode(hmac_value)
+    
+    print(encoded)
+    # the encoded string is the one in between b'' so b'{encoded string}'
 	 

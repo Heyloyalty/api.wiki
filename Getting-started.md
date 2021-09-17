@@ -170,7 +170,7 @@ To achieve access to our API with .NET, the following is an example which can gr
     }
 	
 ## Note about Python
-This is the python equivalent to the php line shown above **base64_encode(hash_hmac('sha256', 'Fri, 24 May 2013 13:16:26 GMT', 'API_SECRET'))**
+This is the python equivalent to the php signature creation shown above
 
     from datetime import datetime    
     import hashlib

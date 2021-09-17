@@ -170,7 +170,7 @@ To achieve access to our API with .NET, the following is an example which can gr
     }
 	
 ## Note about Python
-This is the python equivalent to the php signature creation shown above
+This is the python equivalent to the php Request signature creation shown above
 
     from datetime import datetime    
     import hashlib

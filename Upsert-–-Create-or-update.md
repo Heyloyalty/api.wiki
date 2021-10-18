@@ -50,6 +50,34 @@ In the above example, the email will be used as the unique identifier to update 
 
 
 
+### When using opt-in
+If your list is using opt-in (meaning members need to accept the sign-up to the list), you can add a key-value pair, that will search through temporary members as well and update those if no active member is found.
+
+add the key-value "search_temporary": true, to the existence json, before the member-key
+
+	{
+		"unique_field": "mobile",
+		"search_temporary": true,
+		"member": {
+			"firstname": "James",
+			"lastname": "Heyloyalty",
+			"mobile": "121314151313",
+			"email": "cst@heyloyalty.com",
+			"birthdate": "1982-05-01",
+			"address": "Jens Baggesens vej 47",
+			"postalcode": "8200",
+			"city": "Århus N",
+			"shop": "1464",
+			"sex": "1",
+			"country": "53",
+			"single_choice_fieldtest": "31995",
+			"Yes_no": "1",
+			"mulitple_choice_fieldtest": ["44738","44739"]
+		}
+	} 
+
+
+
 Only the fields sent using the upsert, will be created or updated on the member. If more fields are available on the list, these will be untouched.
 
 ## NOTES

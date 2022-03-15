@@ -6,6 +6,7 @@
 * [Delete a member](#delete)
 * [Delete multiple members on account](#delete_multiple)
 * [Import members](#import)
+* [Move/copy member](#moveMember)
 
 <a name="Types"></a>
 ## Request types
@@ -522,3 +523,54 @@ Other import errors will be sent to sendErrorsTo parameter
 **Countrycodes**
 
 For more info, use our overview of the API bulk setup [here](https://support.heyloyalty.com/hc/en-us/articles/213309069?flash_digest=f5a2fac14e0bcc669e922e3b486f8e21085c5ac4#6)
+
+
+<a name="moveMember"></a>
+## Move member between lists on account
+
+This will move a member from one list to another.
+
+	POST v1/lists/:listid/members/bulk/[action]
+
+Action is a variable to define if member should be moved from one list to another or copied from one list to another. 
+replace [action] with either copy or move
+
+Name					| Example
+-----------------------	| -------
+move                   | moves the member from one list to specified list (see parameters). This will NOT trigger opt-in or send out welcome-emails. 
+copy                   | copy will create a new member on specified list (see parameters). a New member will trigger opt-in and welcome-emails 
+
+	
+### Parameters
+
+
+Name     | explanation					| options
+-----------------------	| ------- | -------------
+listId		| takes the recipient list ID, the members should be moved or created on | :listid (int)
+handleDuplicates[field]		| Defines which field(s) should be use as unique identifier in case member exists on recipient list | email, mobile, both
+handleDuplicates[action]	| defines what action should be taken, when moving/copying members. Patch with new data, otherwise keep existing. Update with new data and delete the rest. Skip duplicates-check and create new member (duplicates can occur). | patch, update, skip
+members[0] | defines which member is moved/copied. You can add more members, by adding multiple members[], eg: members[1] | :memberId
+
+## NOTE
+If a member exists on the recipient list and you're updating/patching members, this member will be updated. This means the existing members (on the recipient list) memberId will be kept and the member you moved/copied will be removed.
+
+### Example
+
+	/v1/lists/:listid/members/bulk/copy?listId=1&handleDuplicates[field]=email&handleDuplicates[action]=patch&members[0]=111111-2222-3333-4444-5555555555
+
+
+### Example with multiple members
+
+	/v1/lists/:listid/members/bulk/copy?listId=1&handleDuplicates[field]=email&handleDuplicates[action]=patch&members[0]=111111-2222-3333-4444-5555555555&members[1]=aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeee
+
+### Response status
+
+Status: 200 OK
+
+### Reponse Body
+
+{
+    "count": true
+}
+
+

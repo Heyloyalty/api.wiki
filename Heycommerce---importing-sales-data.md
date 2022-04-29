@@ -27,7 +27,7 @@ fields_selected | Array of fields, where the first one matches the first column 
 Example in cURL
 
      curl -X POST \
-     https://tracking.heycommerce.dk/api/booking/import/8 \
+     https://tracking.heycommerce.dk/api/booking/import/[integrationID] \
      -H 'Cache-Control: no-cache' \
      -H 'content-type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW' \
      -F file=@/home/sk/booking.csv \

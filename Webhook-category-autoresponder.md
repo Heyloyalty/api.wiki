@@ -199,3 +199,25 @@ This example allows you to replace all occurrences of {ExternalFields.name} in t
 
 **Note:** Any mergetags not specified in ExternalFields but that exists in the email will not by default be deleted so if you want to send an email to a customer without a name use:
 "name": "" instead of leaving the field out.
+
+
+### Example of Data for sms
+
+``` 
+{
+	"TriggerDisplayName": "webhook-category",
+	"EventDateTime": "2022-01-26T02:20:42+0100",
+	"Format": "sms",
+	"Context": {
+		"UserId": "12345678",
+		"Category": "sms-test",
+		"ListId": -1
+	},
+	"Content": [{}],
+	"ExternalFields": {
+		"name": "Heyloyalty",
+		"area": "Aarhus",
+		"body":"Sms content"
+	}
+}
+```

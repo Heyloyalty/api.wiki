@@ -176,18 +176,19 @@ This is the python equivalent to the php Request signature creation shown above
     import hashlib
     import hmac
     import base64
-    
+
     now =  datetime.now() #current time
     timestamp = now.strftime("%a, %d %b %Y %H:%M:%S GMT")  #RFC 1123 format
-    secret_key = "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" #replace with API secret from account
+    api_key = "------------" #replace with you API key from your account
+    secret_key = "---------------------" #replace with API secret from your account
     
     byte_key = bytes(secret_key, 'UTF-8')
     stamp = timestamp.encode()
     
     hmac_value = hmac.new(byte_key, stamp, hashlib.sha256).hexdigest()
-    hmac_value = hmac_value.encode('ascii')
+    hmac_value = hmac_value.encode()
     encoded = base64.b64encode(hmac_value)
     
-    print(encoded)
-    # the encoded string is the one in between b'' so b'{encoded string}'
-	 
+    print('api key: ' + api_key)
+    print("timestamp: " + timestamp)
+    print("encoded: " + encoded.decode())	 

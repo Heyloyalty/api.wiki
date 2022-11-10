@@ -16,5 +16,14 @@ If the voucher used is "ABC123" you add this to the endpoint, found within your 
 ### Example
 In the given example {groupdID} is 42 and the voucher sent to the customer is ABC123
 
-`https://api.heyloyalty.com/loyalty/v1/voucher/42/ABC123`
+Make a POST call to endpoint:
 
+`POST https://api.heyloyalty.com/loyalty/v1/voucher/42/ABC123`
+
+
+## IF you recieve an error
+If you recieve "voucher not found", it is because of the following:
+* Voucher doesn't exist
+* If the voucher isn't reserved to a member
+* If the voucher doesn't have a member_ID attached to it
+* if it has been registered as "used"

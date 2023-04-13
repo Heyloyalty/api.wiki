@@ -37,51 +37,50 @@ Example of how to generate a request signature:
 One of our developers have made a <a href="https://github.com/SkouRene/HL-phpclient">phpclient</a>
 ## Header generation
 The example shows how the headers are generated for the API server. The code snippet does not use any external libraries, which allows it to be used as `php -f script.php` for rapid generation of headers.
-
-	<?php
+```php
+<?php
 	
-	define('API_KEY', 'xxxxxxxx');
-	define('API_SECRET', 'xxxxxxxxxxxxxxxxxx');
+define('API_KEY', 'xxxxxxxx');
+define('API_SECRET', 'xxxxxxxxxxxxxxxxxx');
 
-	$requestTimestamp = gmdate("D, d M Y H:i:s") . ' GMT';
-	$requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SECRET));
+$requestTimestamp = gmdate("D, d M Y H:i:s") . ' GMT';
+$requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SECRET));
 
-	print "\r\n";
-	print "--- HTTP Headers ---\r\n";
-	print 'X-Request-Timestamp: ' . $requestTimestamp . "\n\r";
-	print 'Authorization: ' . 'Basic ' . base64_encode(API_KEY .':'. $requestSignature) . "\n\r";
-	print "\r\n";
-	print "\r\n";
-	exit(0);
-
+print "\r\n";
+print "--- HTTP Headers ---\r\n";
+print 'X-Request-Timestamp: ' . $requestTimestamp . "\n\r";
+print 'Authorization: ' . 'Basic ' . base64_encode(API_KEY .':'. $requestSignature) . "\n\r";
+print "\r\n";
+print "\r\n";
+exit(0);
+```
 ## Code example
 
 This example shows how to get members from a list in PHP. It uses the Guzzle client version 7.5. Read the Guzzle documentation <a href="http://guzzle.readthedocs.org/en/latest/index.html">here</a>.
 ```php
-	<?php
+<?php
 	
-	use GuzzleHttp\Client;
-	use GuzzleHttp\RequestOptions;
+use GuzzleHttp\Client;
+use GuzzleHttp\RequestOptions;
 
-	define('API_KEY', 'xxxxxxxxxxxxxxxxxxx');
-	define('API_SECRET', 'xxxxxxxxxxxxxxxxxxxxxxxxxxxx');
+define('API_KEY', 'xxxxxxxxxxxxxxxxxxx');
+define('API_SECRET', 'xxxxxxxxxxxxxxxxxxxxxxxxxxxx');
 
-	$client = new Client([
-	    'base_uri' => 'https://api.heyloyalty.com/loyalty/v1/',
-	]);
+$client = new Client([
+    'base_uri' => 'https://api.heyloyalty.com/loyalty/v1/',
+]);
 
-	$requestTimestamp = gmdate("D, d M Y H:i:s") . ' GMT';
-	$requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SECRET));
+$requestTimestamp = gmdate("D, d M Y H:i:s") . ' GMT';
+$requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SECRET));
 
-	$response = $client->get('lists/1/members', [
-	    'headers' => [
-	        'X-Request-Timestamp' => $requestTimestamp,
-	    ],
-	    'auth' => [API_KEY, $requestSignature],
-	    RequestOptions::HTTP_ERRORS => false, // Disable throwing exceptions on HTTP errors
-	]);
-
-	$jsonResponse = json_decode($response->getBody(), true);
+$response = $client->get('lists/1/members', [
+    'headers' => [
+        'X-Request-Timestamp' => $requestTimestamp,
+    ],
+    'auth' => [API_KEY, $requestSignature],
+    RequestOptions::HTTP_ERRORS => false, // Disable throwing exceptions on HTTP errors
+]);
+$jsonResponse = json_decode($response->getBody(), true);
 ```
 
 

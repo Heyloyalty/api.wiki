@@ -57,7 +57,7 @@ The example shows how the headers are generated for the API server. The code sni
 ## Code example
 
 This example shows how to get members from a list in PHP. It uses the Guzzle client version 7.5. Read the Guzzle documentation <a href="http://guzzle.readthedocs.org/en/latest/index.html">here</a>.
-
+```php
 	<?php
 	
 	use GuzzleHttp\Client;
@@ -82,7 +82,7 @@ This example shows how to get members from a list in PHP. It uses the Guzzle cli
 	]);
 
 	$jsonResponse = json_decode($response->getBody(), true);
-
+```
 
 
 

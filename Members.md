@@ -82,8 +82,8 @@ Filters are case insensitive.
 
 Status: 200 OK
 
-
-	{
+```json
+{
     "page": 1,
     "per_page": 50,
     "total": 2020,
@@ -148,7 +148,8 @@ Status: 200 OK
         },
         ...
     ]
-	}
+}
+```
 
 <br/><b>No members</b><br/>
 Status 200 ok <br/>

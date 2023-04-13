@@ -56,25 +56,32 @@ The example shows how the headers are generated for the API server. The code sni
 
 ## Code example
 
-This example shows how to get members from a list in PHP. It uses the Guzzle client version 3.8. Read the Guzzle documentation <a href="http://guzzle.readthedocs.org/en/latest/index.html">here</a>.
+This example shows how to get members from a list in PHP. It uses the Guzzle client version 7.5. Read the Guzzle documentation <a href="http://guzzle.readthedocs.org/en/latest/index.html">here</a>.
 
 	<?php
 	
-	use Guzzle\Http\Client;
-	
+	use GuzzleHttp\Client;
+	use GuzzleHttp\RequestOptions;
+
 	define('API_KEY', 'xxxxxxxxxxxxxxxxxxx');
 	define('API_SECRET', 'xxxxxxxxxxxxxxxxxxxxxxxxxxxx');
-	
-	$client = new Client();	
-	$host = 'https://api.heyloyalty.com';	
-	$request = $client->get($host.'/loyalty/v1/lists/1/members');	
-	$requestTimestamp = gmdate("D, d M Y H:i:s") . ' GMT';	
-	$requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SECRET));	
-	$request->setAuth(API_KEY, $requestSignature);	
-	$request->addHeader('X-Request-Timestamp', $requestTimestamp);	
-	$response = $request->send()->json();
-	
-	var_dump($response);
+
+	$client = new Client([
+	    'base_uri' => 'https://api.heyloyalty.com/loyalty/v1/',
+	]);
+
+	$requestTimestamp = gmdate("D, d M Y H:i:s") . ' GMT';
+	$requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SECRET));
+
+	$response = $client->get('lists/1/members', [
+	    'headers' => [
+	        'X-Request-Timestamp' => $requestTimestamp,
+	    ],
+	    'auth' => [API_KEY, $requestSignature],
+	    RequestOptions::HTTP_ERRORS => false, // Disable throwing exceptions on HTTP errors
+	]);
+
+	$jsonResponse = json_decode($response->getBody(), true);
 
 
 

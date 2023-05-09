@@ -14,7 +14,7 @@ name                    | options                | note
 file                    | csv                    | This should contain your file
 delimiter               | , ; pipe               | what separates the 
 skip_header_line        | true or false          | Skip the first line of csv-file
-date_format             | iso6801                | Timeformat used in csv-file
+date_format             | Y-m-d H:i:s            | Timeformat used in csv-file
 sendErrorsTo            | hey@heyloyalty.com     | If any errors occur when checking the import, this email will be notified
 duplicate_field         | email, bookingid...    | Defines what field should be the unique value, in case of duplicates
 handle_existing         | update, overwrite      | what should be done in case of duplicates. Update will update the fields in the csv-file. Overwrite will update the fields and delete any non-updated

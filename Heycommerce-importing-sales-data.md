@@ -16,7 +16,7 @@ Name         | Description                                      | Type      | Re
 file         | this is your csv file with historical orderdata        | csv    | x
 delimiter | The delimiter tells us, what separates the columns in the attached file | , ; : _pipe_   | x
 skip_header_line | notifies rather we should import the first row in the file.                                  | boolean (true/false)| x
-date_format| defines the date format used in the file                                 | iso6801    | x
+date_format| defines the date format used in the file                                 | Y-m-d H:i:s| x
 sendErrorsTo | Who to notify if there is an error with the import  | string    | x
 fields_selected | Array of fields, where the first one matches the first column in the file      | string    | 
 

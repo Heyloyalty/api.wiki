@@ -22,7 +22,9 @@ fields_selected[]       |                        | These fields are defined by t
 
 
 fields_selected[] can have as many repeats as necessary. If you wish to skip columns in the import-file, you can add these to the form, but leave the value empty. 
-fields_selected[] will be imported in the order they appear in the file and mapped to the corresponding field, by the name of the given in value
+fields_selected[] will be imported in the order they appear in the file and mapped to the corresponding field, by the name of the given in value.
+
+Event_type can be defined as either "bought" or "cancelled". 
 
 
 	EG: if the first column in your importfile contains email, this should be the fields fields_selected[] with email as value

@@ -153,7 +153,7 @@ Status: 200 OK
 
 ### Define member status
 If you wish to only see results for members with a specific status (active, unsubscribed or temporary) you can define this as a parameter. 
-The parameter i "show" followed by the status. 
+The parameter i "show" followed by the status. This parameter can be combined with regular filtering.
 
 the following status' are available:
 
@@ -164,6 +164,8 @@ show  | removed                   | only unsubscribed members
 show  | temporary                 | only temporary members (These are removed after 30 days of temporary status)
 
 The "show" parameter is optional. If "Show" is not set as a parameter, we will default to returning active members.
+
+	GET /lists/:listid/members?show=removed
 
 
 

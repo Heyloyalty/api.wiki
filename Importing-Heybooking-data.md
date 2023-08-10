@@ -3,6 +3,8 @@
 After activating your Heycommerce database (or Booking database) in Heyloyalty, you can opt for adding data using different methods. 
 Below is described how our API import works.
 
+The IntegrationID is available from your Heyloyalty account, when looking at your Heycommerce integration. 
+
 
 Authentication is the same as your account authentication.
 
@@ -54,3 +56,12 @@ cURL example
 	--form 'fields_selected[]="status"'
 
 Note: fields_selected[] with no value will skip this particular column in the file.
+
+
+# See imported data
+You can see your imported bookings, by using a GET request and the following endpoint api/booking/show/{intgrationId}/{booking_id}
+Here you will need to replace the ID's with your specific ID's. 
+
+###Example
+
+	http://tracking.heyloyalty.com/api/booking/show/1234/bookingno1

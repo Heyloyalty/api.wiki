@@ -151,6 +151,22 @@ Status: 200 OK
 }
 ```
 
+### Define member status
+If you wish to only see results for members with a specific status (active, unsubscribed or temporary) you can define this as a parameter. 
+The parameter i "show" followed by the status. 
+
+the following status' are available:
+
+Name  | Value                     | returns
+----- | --------------------------| ------------------------------------------
+show  | active                    | only active members (default if not set)
+show  | removed                   | only unsubscribed members
+show  | temporary                 | only temporary members (These are removed after 30 days of temporary status)
+
+The "show" parameter is optional. If "Show" is not set as a parameter, we will default to returning active members.
+
+
+
 <br/><b>No members</b><br/>
 Status 200 ok <br/>
 <pre><code>{"page": 1,"per_page": 50,"total": 0,"members": [] }</code></pre>

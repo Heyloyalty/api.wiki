@@ -472,8 +472,14 @@ Responsbody:
 Make sure, not to update unsubscribed members. This will change the information originally given by the subscriber. This is not adviced.
 If the subscriber wishes to resubscribe, you should create a new member.
 
-Sending a delete event to an already unsubscribe (deleted) member, will anonymize his data permanently.
 
+### Anonymize or obscure member 
+
+If you wish to anonymize a members data (right to be forgotten), you can use the DELETE route on a member (incl. memberID) and add "/obscure" to the route. 
+	/loyalty/v1/lists/{id}/members/{memberId}/obscure
+
+This will obscure all memberdata (this i irreversible). 
+Only members who have been unsubscribed, can be obscured.
 
 <a name="import"></a>
 ## Import members

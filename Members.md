@@ -476,6 +476,7 @@ If the subscriber wishes to resubscribe, you should create a new member.
 ### Anonymize or obscure member 
 
 If you wish to anonymize a members data (right to be forgotten), you can use the DELETE route on a member (incl. memberID) and add "/obscure" to the route. 
+
 	/loyalty/v1/lists/{id}/members/{memberId}/obscure
 
 This will obscure all memberdata (this i irreversible). 

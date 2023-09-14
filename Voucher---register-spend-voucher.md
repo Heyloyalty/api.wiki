@@ -5,7 +5,8 @@ Using the endpoint requires standard authorization for your account.
 
 Otherwise all you need is to add the voucher used by the customer, at the end:
 
-![image](https://user-images.githubusercontent.com/19466416/171397037-f015b3c3-dcc1-40ad-827b-84ab616afe37.png)
+![image](https://github.com/Heyloyalty/api/assets/19466416/9fe69b0d-30df-45ff-b661-700886811b03)
+
 
 
 Note: when fetching your endpoint {groupID} will be an integer for your vouchergroup. {voucher} should be the value for the voucher

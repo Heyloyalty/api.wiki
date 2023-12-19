@@ -48,8 +48,8 @@ $requestSignature = base64_encode(hash_hmac('sha256', $requestTimestamp, API_SEC
 
 print "\r\n";
 print "--- HTTP Headers ---\r\n";
-print 'X-Request-Timestamp: ' . $requestTimestamp . "\n\r";
-print 'Authorization: ' . 'Basic ' . base64_encode(API_KEY .':'. $requestSignature) . "\n\r";
+print 'X-Request-Timestamp: ' . $requestTimestamp . "\r\n";
+print 'Authorization: ' . 'Basic ' . base64_encode(API_KEY .':'. $requestSignature) . "\r\n";
 print "\r\n";
 print "\r\n";
 exit(0);

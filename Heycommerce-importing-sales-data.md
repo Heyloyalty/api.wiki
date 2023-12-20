@@ -58,7 +58,7 @@ Below you'll see a list of all fields available to use in your import
 
 Name         | Description                                      | Type                                         
 ------------ | -------------------------------------------------|-----------
-member_email | The email associated with the purchase | string
+email | The email associated with the purchase | string
 product_id | The specific productID that has been purchased | string
 category_id | The categoryID associated with the product purchased | string
 category_name | The category name with the product purchased | string

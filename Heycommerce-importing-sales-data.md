@@ -1,6 +1,6 @@
 The endpoint used for importing is
 
-	https://bi.heyloyalty.com/api/transaction/import/[id]
+	https://tracking.heycommerce.dk/api/transaction/import/[id]
 
 where [id] is the specific trackingID found within your account below the Heycommerce integration.
 The authentication used for the endpoint is the same used to authenticate towards an account.
@@ -27,7 +27,7 @@ fields_selected | Array of fields, where the first one matches the first column 
 Example in cURL
 
      curl -X POST \
-     https://tracking.heycommerce.dk/api/booking/import/[integrationID] \
+     https://tracking.heycommerce.dk/api/transaction/import/[integrationID] \
      -H 'Cache-Control: no-cache' \
      -H 'content-type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW' \
      -F file=@/home/sk/booking.csv \

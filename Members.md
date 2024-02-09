@@ -547,6 +547,10 @@ NOTE: If you want your automations to trigger but skip the opt-in from certain i
 
 Other import errors will be sent to sendErrorsTo parameter
 
+### Daily import limit
+
+Accounts have a maximum of available imports for any given day. If you exceed your limit, the api will let you know, you've hit your limit. The limit depends on your account licens.
+
 **Countrycodes**
 
 For more info, use our overview of the API bulk setup [here](https://support.heyloyalty.com/hc/en-us/articles/213309069?flash_digest=f5a2fac14e0bcc669e922e3b486f8e21085c5ac4#6)

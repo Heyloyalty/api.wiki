@@ -34,7 +34,7 @@ Event_type can be defined as either "bought" or "cancelled".
 
 cURL example
 
-	curl --location -g --request POST 'http://tracking.heyloyalty.com/api/booking/import/[integration-ID]' \
+	curl --location -g --request POST 'https://tracking.heyloyalty.com/api/booking/import/[integration-ID]' \
 	--header 'Cache-Control: no-cache' \
         --header 'X-Request-Timestamp: Tue, 01 Nov 2021 12:52:38 GMT' \
 	--header 'Authorization: Basic MTIzNDoxMjM0' \

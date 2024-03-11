@@ -198,3 +198,30 @@ This is the python equivalent to the php Request signature creation shown above
     print('api key: ' + api_key)
     print("timestamp: " + timestamp)
     print("encoded: " + encoded.decode())	 
+
+## Note about NodeJS
+
+This example shows how to get members from a list in NodeJS. It uses the built-in `crypto` module to generate the authentication headers.
+
+```javascript
+import { createHmac } from 'crypto';
+
+const api_key = 'API_KEY'; // replace with you API key from your account
+const secret_key = 'SECRET_KEY'; // replace with API secret from your account
+
+const requestTimestamp = new Date().toUTCString();
+
+const requestHashed = createHmac('sha256', secret_key).update(requestTimestamp).digest('hex');
+const requestSignature = Buffer.from(requestHashed).toString('base64');
+
+const authKey = Buffer.from(api_key + ':' + requestSignature).toString('base64');
+
+const response = await fetch(`https://api.heyloyalty.com/loyalty/v1/lists/1/members`, {
+  method: 'GET',
+  headers: {
+    Accept: 'application/json',
+    'X-Request-Timestamp': requestTimestamp,
+    Authorization: `Basic ${authKey}`
+  }
+});
+```

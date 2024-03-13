@@ -545,6 +545,8 @@ NOTE: If you want your automations to trigger but skip the opt-in from certain i
 
 	Statuscode 500 Internal Server Error
 
+	The selected field {fieldname} does not exist on the list {listname}
+
 Other import errors will be sent to sendErrorsTo parameter
 
 ### Daily import limit

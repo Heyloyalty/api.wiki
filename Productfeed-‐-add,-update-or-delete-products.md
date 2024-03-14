@@ -1,4 +1,5 @@
 **Still in development!!**
+Since this is still in development, functions and options, might update
 
 If prefered, you can add, delete or update products directly via our API. 
 After setting up a productfeed, you can use a GET request to get the fields for your specific productfeed. 
@@ -45,11 +46,16 @@ Add any field, already created on the productfeed mapping, relevant for the prod
 "Discount": "57",
 "PlusPrice": "1098",
 "Instock": true
-   }
+}
 
 
-If you need to remove 
+If you need to remove a product, you can do so, by utilizing DELETE
 
 	DELETE /loyalty/v1/products/{productFeedId}
 
-The DELETE endpoint will delede
+DELETE takes a json-object, containing a single productId. In the below example, two products will be deleted from the productfeed:
+
+[
+   "Traebriketters",
+   "8 mm Sambas"
+]

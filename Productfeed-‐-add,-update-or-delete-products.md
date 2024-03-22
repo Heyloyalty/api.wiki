@@ -46,7 +46,7 @@ Add any field, already created on the productfeed mapping, relevant for the prod
 "Discount": "57",
 "PlusPrice": "1098",
 "Instock": true
-}
+}]
 
 
 If you need to remove a product, you can do so, by utilizing DELETE

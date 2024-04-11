@@ -14,6 +14,31 @@ Below you can see an image of the setup page. We will refer back to this image, 
 ![image](https://github.com/Heyloyalty/api/assets/19466416/0f46d0b2-4de0-4506-992f-c498c6e7e114)
 
 
+Below you'll see (from top to bottom) the fields available and what they do
+
+Name         | Description                   | Note
+------------ | ----------------------------- | -------
+URL          | Your webservice URL           | Mandatory
+Contact email| In case of issues or your webservice becomes unresponsive after 3 attempts this email will recieve notification | 
+Send as raw json| Default on new webhooks    | optional
+Simplified format | An extended option. Payload will be restructure. See example in setup.   | optional
+Test payload | This is an extension made for Navision    | optional
+Authentication type| If you wish to add authentication to your webservice. Basic Auth and Oauth2 is available    | optional
+
+
+Below you're able to define what eventtypes should send webhooks to your service. 
+Choose from (minimum one option needs to be checked):
+* New subscriber (email, phone)
+* New subscriber (heypush)
+* Update subscriber
+* Unsubscribe subscriber
+* Spam complaint
+* Click (when a subscriber clicks in an email)
+* Opening (when a subscriber opens an email)
+* Hard bounces (when a subscriber's email address hard bounces)
+* Anonymized subscriber
+* Sent (when a subscriber receives an email)
+* Send a reply back at transactional emails
 
 
 <a name="output"></a>

@@ -15,6 +15,7 @@ The POST function will create (or update) a product. if one already exists, the 
 It takes a json-object:
 
 Post: 
+
 	[
 	    {
 	        "productId": "Traebriketter",
@@ -54,7 +55,7 @@ If you need to remove a product, you can do so, by utilizing DELETE
 
 DELETE takes a json-object, containing a single productId. In the below example, two products will be deleted from the productfeed:
 
-[
-   "Traebriketters",
-   "8 mm Sambas"
-]
+	[
+	   "Traebriketters",
+	   "8 mm Sambas"
+	]

@@ -30,23 +30,21 @@ Add any field, already created on the productfeed mapping, relevant for the prod
 
 **Example**
 
-[{
-"productId": "17714",
-"Productname": "Ophold p\u00e5 Hotel Norden",
-"Productpageurl": "https:\/\/dealhunter.dk\/deals\/ophold-pa-hotel-norden-17714",
-"Productpictureurl": "https:\/\/dealhunter-productiondk.s3.amazonaws.com\/uploads\/Zc4p0A1iGueNYQRa_293x196.jpg",
-"Pictureheight": 293,
-"Picturewidth": 196,
-"Categoryid": "1",
-"Categoryname": "Ophold & Rejser",
-"Brand": "Hotel Norden",
-"Description": "<p>Inviter \u00e9n du holder af med p\u00e5 en 3-dages miniferie p\u00e5 Hotel Norden. I f\u00e5r et&nbsp;flot dobbeltv\u00e6relse, 2-retters menu\/buffet hver aften, morgenbuffet hver morgen samt adgang til indend\u00f8rs pool.<\/p>",
-"Price": "1198",
-"Retailprice": "2800",
-"Discount": "57",
-"PlusPrice": "1098",
-"Instock": true
-}]
+	[{
+	   "productId": "17714",
+	   "Productname": "Ophold p\u00e5 Hotel Norden",
+	   "Productpageurl": "https:\/\/dealhunter.dk\/deals\/ophold-pa-hotel-norden-17714",
+	   "Productpictureurl": "https:\/\/heyloyalty.s3.amazonaws.com\/uploads\/Zc4p0dd_293x196.jpg",
+	   "Categoryid": "1",
+	   "Categoryname": "Rejser",
+	   "Brand": "Hotel Norden",
+	   "Description": "<p>Inviter en du holder af med på miniferie . Indeholder flot dobbeltværelse, 2-retters menu hver aften, morgenbuffet hver morgen samt adgang til indendørs pool.<\/p>",
+	   "Price": "999",
+	   "Retailprice": "2800",
+	   "Discount": "65",
+	   "PlusPrice": "899",
+	   "Instock": true
+	}]
 
 
 If you need to remove a product, you can do so, by utilizing DELETE

@@ -43,7 +43,8 @@ Add any field, already created on the productfeed mapping, relevant for the prod
 	   "Retailprice": "2800",
 	   "Discount": "65",
 	   "PlusPrice": "899",
-	   "Instock": true
+	   "Instock": true,
+	   "account_id": 1
 	}]
 
 

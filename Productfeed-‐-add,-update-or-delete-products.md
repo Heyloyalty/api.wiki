@@ -6,7 +6,7 @@ After setting up a productfeed, you can use a GET request to get the fields for 
 
 	GET /integrations/productfeed-mapping/{id}
 
-The productfeed has the following endpoints:
+The productfeed has the following endpoints, GET (as above), POST and DELETE:
 
 	POST /loyalty/v1/products/{productFeedId}
 
@@ -48,6 +48,8 @@ Add any field, already created on the productfeed mapping, relevant for the prod
 	   "account_id": 1
 	}]
 
+
+### Delete products
 
 If you need to remove a product, you can do so, by utilizing DELETE
 

@@ -4,7 +4,7 @@ Since this is still in development, features and options might be added later. E
 If prefered, you can add, delete or update products directly via our API. 
 After setting up a productfeed, you can use a GET request to get the fields for your specific productfeed. 
 
-	GET /integrations/productfeed-mapping/{id}
+	GET /loyalty/v1/integrations/productfeed-mapping/{id}
 
 The productfeed has the following endpoints, GET (as above), POST and DELETE:
 

@@ -371,7 +371,7 @@ Updates an existing member. You can use either PUT or PATCH
 
 The same parameters as Create member applies.
 
-Note that this method overrides all field values for the given member. This means you can't update a sigle fields value, and leave the rest of the values as is.
+Note that this method overrides all field values for the given member. This means you can't update a single fields value, and leave the rest of the values as is.
 
 **PATCH**
 

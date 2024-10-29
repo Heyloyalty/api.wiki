@@ -71,28 +71,10 @@ original_price | If the product had a sale price, this field should contain the 
 discount | the amount of discount (if product was on sale) | string
 description | The product description | string
 currency | The currency of the product | string
-custom_field_1 | Defined by the productfeed mapping | string
-custom_field_2 | Defined by the productfeed mapping | string
-custom_field_3 | Defined by the productfeed mapping | string
-custom_field_4 | Defined by the productfeed mapping | string
-custom_field_5 | Defined by the productfeed mapping | string
-custom_field_6 | Defined by the productfeed mapping | string
-custom_field_7 | Defined by the productfeed mapping | string
-custom_field_8 | Defined by the productfeed mapping | string
-custom_field_9 | Defined by the productfeed mapping | string
-custom_field_10 | Defined by the productfeed mapping | string
-custom_field_11 | Defined by the productfeed mapping | string
-custom_field_12 | Defined by the productfeed mapping | string
-custom_field_13 | Defined by the productfeed mapping | string
-custom_field_14 | Defined by the productfeed mapping | string
-custom_field_15 | Defined by the productfeed mapping | string
-custom_field_16 | Defined by the productfeed mapping | string
-custom_field_17 | Defined by the productfeed mapping | string
-custom_field_18 | Defined by the productfeed mapping | string
-custom_field_19 | Defined by the productfeed mapping | string
-custom_field_20 | Defined by the productfeed mapping | string
+*customfields | Defined by the productfeed mapping, or the fields created in the tracking setup. | string
 event_type | This should always be "bought" when using import  | string
 amount | The number of the specific product that has been sold |integer
 
 
-
+*customfields are either created, when mapping productfeed or as customfields added to the tracking service. These fields can be populated using onsite tracking or when utilizing the API to add events to your tracking datawarehouse. 
+When using import, these fields have a namingconvention as a "one-to-one", eg: Author = Author (make note of capital letters.

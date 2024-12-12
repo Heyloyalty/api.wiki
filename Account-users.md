@@ -45,7 +45,7 @@ Status 200 ok
         "name": "John",
         "email": "john@doe.com",
         "system_language_id": "1",
-       "reference_id": "1",
+        "reference_id": "1",
         "timezone_id": "326",
         "created_at": "2014-01-01 00:00:00",
         "updated_at": "2014-01-01 00:00:00"

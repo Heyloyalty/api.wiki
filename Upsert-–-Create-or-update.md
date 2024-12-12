@@ -18,7 +18,7 @@ Below is a POST call made to a specific list
 			"firstname": "James",
 			"lastname": "Heyloyalty",
 			"mobile": "121314151313",
-			"email": "cst@heyloyalty.com",
+			"email": "support@heyloyalty.com",
 			"birthdate": "1982-05-01",
 			"address": "Jens Baggesens vej 47",
 			"postalcode": "8200",
@@ -34,7 +34,7 @@ Below is a POST call made to a specific list
 
 
 
-In the above example, the email will be used as the unique identifier to update the member with cst@heyloyalty.com as his email. If no such member exist, it will be created. The POST should be sent as raw JSON.
+In the above example, the email will be used as the unique identifier to update the member with support@heyloyalty.com as his email. If no such member exist, it will be created. The POST should be sent as raw JSON.
 
 ### Response on create
 	{

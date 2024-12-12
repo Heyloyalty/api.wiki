@@ -90,7 +90,7 @@ Status 200 ok
 </code></pre>
 
 ### Error response
-<b>Account don't excist</b><br/>
+<b>Account don't exist</b><br/>
 Status 404 account not found<br/>
 
 <b>User not found</b><br/>
@@ -122,7 +122,7 @@ Status 200 ok
 <pre><code>{ "id": 2 }</code></pre>
 
 ### Error response
-<b>Account don't excist</b><br/>
+<b>Account don't exist</b><br/>
 Status 404 account not found<br/>
 
 <b>Missing fields</b><br/>
@@ -159,10 +159,10 @@ Updates a user with account id 1 and user id 2
 Status 204 on content
 
 ### Error response
-<b>Account don't excist</b><br/>
+<b>Account don't exist</b><br/>
 Status 404 account not found<br/>
 
-<b>User don't excist</b><br/>
+<b>User don't exist</b><br/>
 Status 404 user not found<br/>
 
 <b>Missing fields</b><br/>
@@ -200,8 +200,8 @@ Deletes a user on account with id 1 and user id 2
 Status 204 on content
 
 ### Error response
-<b>Account don't excist</b><br/>
+<b>Account don't exist</b><br/>
 Status 404 account not found<br/>
 
-<b>User don't excist</b><br/>
+<b>User don't exist</b><br/>
 Status 404 user not found<br/>

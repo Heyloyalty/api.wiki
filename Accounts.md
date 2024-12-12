@@ -203,7 +203,7 @@ Suspend an account
 Status 204 no content
 
 ### Error response
-<b>Account don't excist</b><br/>
+<b>Account don't exist</b><br/>
 Status 404 account not found
 
 
@@ -230,7 +230,7 @@ The method does not return anything on success
 
 ### Error response
 
-<b>Account don't excist</b><br/>
+<b>Account don't exist</b><br/>
 Status 404 account not found
 
 <a name="heypush"></a>

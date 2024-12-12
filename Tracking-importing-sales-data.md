@@ -2,7 +2,7 @@ The endpoint used for importing is
 
 	https://tracking.heycommerce.dk/api/transaction/import/[id]
 
-where [id] is the specific trackingID found within your account below the Heycommerce integration.
+where [id] is the specific trackingID found within your account below the Tracking integration.
 The authentication used for the endpoint is the same used to authenticate towards an account.
 
 * [Setting parameters](#settings)
@@ -49,7 +49,7 @@ Example in cURL
 
 
 Fields noted with empty value indicates "skip this row in the file"
-When using the import function, make sure to reference columns in the importfile to the field you wish to import data too, within your heycommerce integration.
+When using the import function, make sure to reference columns in the importfile to the field you wish to import data too, within your tracking integration.
 
 
 <a name="fields"></a>

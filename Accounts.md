@@ -11,7 +11,7 @@ When issuing calls to the Heyloyalty Partner API you will be able to manage your
 * [Create an account](#create)
 * [Edit an account](#edit)
 * [Delete an account](#delete)
-* [Heypush feature on an account](#heypush)
+* [Webpush feature on an account](#Webpush)
 
 <a name="accounts"></a>
 ## Get accounts
@@ -233,9 +233,9 @@ The method does not return anything on success
 <b>Account don't exist</b><br/>
 Status 404 account not found
 
-<a name="heypush"></a>
-## Heypush feature on an account
-Does account have heypush / adds heypush / removes heypush
+<a name="Webpush"></a>
+## Webpush feature on an account
+Does account have Webpush / adds Webpush / removes Webpush
 
 <pre><code> GET /accounts/:id/heypush </code></pre>
 
@@ -243,7 +243,7 @@ Does account have heypush / adds heypush / removes heypush
 This method takes no parameters
 
 ### Example
-Checks if an account with 1 as id has heypush.
+Checks if an account with 1 as id has Webpush.
 
 <pre><code>https://api.heyloyalty.com/reseller/accounts/1/heypush</code></pre>
 
@@ -265,7 +265,7 @@ Status 404 not found
 This method takes no parameters
 
 ### Example
-Adds heypush to an account with 1 as id.
+Adds Webpush to an account with 1 as id.
 
 <pre><code>https://api.heyloyalty.com/reseller/accounts/1/heypush</code></pre>
 
@@ -275,13 +275,13 @@ Status 200 ok
 The method does not return anything on success
 
 
-<pre><code> DELETE /accounts/:id/heypush </code></pre>
+<pre><code> DELETE /accounts/:id/Webpush </code></pre>
 
 ### Parameters
 This method takes no parameters
 
 ### Example
-Deletes heypush on an account with 1 as id.
+Deletes Webpush on an account with 1 as id.
 
 <pre><code>https://api.heyloyalty.com/reseller/accounts/1/heypush</code></pre>
 

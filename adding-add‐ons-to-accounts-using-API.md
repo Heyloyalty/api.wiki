@@ -1,11 +1,11 @@
 You need a reseller account and access, to use this feature.
-It's meant to let you add "paid features" to an existing account, which you're the active reseller for, from your backend.
+It's meant to let you add "add-ons" to an existing account, which you're the active reseller for, from your backend.
 
 Example for Endpoints can be found below.
 
 
 
-##List paid features currently available
+##List add-ons currently available
 
 GET /reseller/paidfeatures
 
@@ -14,18 +14,18 @@ Response: 200 OK JSON:
 <pre><code>
 [
 {
-"name": "ThisIsAFeature",
+"name": "ThisIsAnAddOn",
 "id": 1
 },
 {
-"name": "ThisIsAnotherFeature",
+"name": "ThisIsAnotherAddOn",
 "id": 8
 }
 ]
 </code></pre>
 
 
-##List paid features on account
+##List add-ons on account
 
 GET /reseller/paidfeatures/account/{accountId}
 
@@ -51,7 +51,7 @@ Errors:
 `400 Bad Request: "Invalid id specified"`
 
 
-##Assign paid feature to account
+##Assign add-on to account
 
 POST /reseller/paidfeatures/assign
 JSON Body:
@@ -73,7 +73,7 @@ Errors:
 
 
 
-##Get accounts with a specific feature
+##Get accounts with a specific add-on
 
 GET reseller/paidfeatures/listAccounts/{featureId}
 <pre><code>
@@ -90,7 +90,7 @@ Errors:
 `400 Bad Request: "Invalid feature specified"`
 
 
-##Delete a feature from an account:
+##Delete an add-on from an account:
 
 DELETE reseller/paidfeatures/{featureId}/{accountId}
 

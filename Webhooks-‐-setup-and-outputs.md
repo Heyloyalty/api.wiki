@@ -29,7 +29,7 @@ Authentication type| If you wish to add authentication to your webservice. Basic
 Below you're able to define what eventtypes should send webhooks to your service. 
 Choose from (minimum one option needs to be checked):
 * New subscriber (email, phone)
-* New subscriber (heypush)
+* New subscriber (Webpush)
 * Update subscriber
 * Unsubscribe subscriber
 * Spam complaint

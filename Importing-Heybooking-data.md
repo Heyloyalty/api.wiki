@@ -1,9 +1,9 @@
-# Importing data to your Heycommerce- or Bookingdatabase
+# Importing data to your Tracking- or Bookingdatabase
 
-After activating your Heycommerce database (or Booking database) in Heyloyalty, you can opt for adding data using different methods. 
+After activating your Tracking database (or Booking database) in Heyloyalty, you can opt for adding data using different methods. 
 Below is described how our API import works.
 
-The IntegrationID is available from your Heyloyalty account, when looking at your Heycommerce integration. 
+The IntegrationID is available from your Heyloyalty account, when looking at your Tracking integration. 
 
 
 Authentication is the same as your account authentication.

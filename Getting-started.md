@@ -88,117 +88,117 @@ $jsonResponse = json_decode($response->getBody(), true);
 ## Note about .NET (C#)
 
 To achieve access to our API with .NET, the following is an example which can grant you access.
+```C#
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Text;
+using System.Net.Http;
+using System.Net.Http.Headers;
+using System.Security.Cryptography;
+using System.Threading.Tasks;
 
-    using System;
-    using System.Collections;
-    using System.Collections.Generic;
-    using System.Text;
-    using System.Net.Http;
-    using System.Net.Http.Headers;
-    using System.Security.Cryptography;
-    using System.Threading.Tasks;
-    
-    namespace HLListsClient
+namespace HLListsClient
+{
+
+    /**
+     *  Heyloyalty api example
+     *  Shows in c# how to authenticate and connect to Heyloyalty api.
+     *  Uses Microsoft Aspnet WebApi client.
+     *  Instal Aspnet Webapi client with package manager console by 
+     *  running the code below.
+     *  
+     *  Install-Package Microsoft.AspNet.WebApi.Client
+     * 
+     */
+    class Program
     {
-    
-        /**
-         *  Heyloyalty api example
-         *  Shows in c# how to authenticate and connect to Heyloyalty api.
-         *  Uses Microsoft Aspnet WebApi client.
-         *  Instal Aspnet Webapi client with package manager console by 
-         *  running the code below.
-         *  
-         *  Install-Package Microsoft.AspNet.WebApi.Client
-         * 
-         */
-        class Program
+        static void Main(string[] args)
         {
-            static void Main(string[] args)
-            {
-                //only block calls in console never in real ui
-                RunAsync().Wait();
-            }
-            //create an asynchronous task
-            static async Task RunAsync()
-            {
-                /**
-                 * Heyloyalty user api settings
-                 */
-                var apiKey = ""; //input your apikey found on your Heyloyalty account
-                var apiSecret = ""; //input your apisecret found on your Heyloyalty account
-                var apiUrl = "https://api.heyloyalty.com/loyalty/v1/";
-    
-                /**
-                 * Heyloyalty partner api settings
-                 * Change isPartner to true to use the partner api
-                 */
-                var isPartner = false;
-    
-                var partnerApiKey = ""; //this key needs to be given to you by Heyloyalty
-                var partnerApiSecret = ""; //this secert needs to be given to you by Heyloyalty
-                var partnerApiUrl = "reseller/";
-                 
-                //if partner variable is set to true, use the partner api settings
-                if(isPartner)
-                {
-                    apiKey = partnerApiKey;
-                    apiSecret = partnerApiSecret;
-                    apiUrl = partnerApiUrl;
-                }
-    
-                //Generate authentication headers:
-                var timeStamp = DateTime.Now.ToString("R");
-                var hmacsha256 = new HMACSHA256(System.Text.Encoding.UTF8.GetBytes(apiSecret));
-                hmacsha256.ComputeHash(System.Text.Encoding.UTF8.GetBytes(timeStamp.ToString()));
-                var hashstring = BitConverter.ToString(hmacsha256.Hash).Replace("-", "").ToLower();
-                var requestSignature = Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes(hashstring));
-                var authorizationString = Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes(apiKey + ":" + requestSignature));
+            //only block calls in console never in real ui
+            RunAsync().Wait();
+        }
+        //create an asynchronous task
+        static async Task RunAsync()
+        {
+            /**
+             * Heyloyalty user api settings
+             */
+            var apiKey = ""; //input your apikey found on your Heyloyalty account
+            var apiSecret = ""; //input your apisecret found on your Heyloyalty account
+            var apiUrl = "https://api.heyloyalty.com/loyalty/v1/";
 
-                var client = new HttpClient();
-                client.DefaultRequestHeaders.Add("X-Request-Timestamp", timeStamp);
-                client.DefaultRequestHeaders.Add("Authorization", "Basic " + authorizationString);
-                client.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
-    
-                // HTTP GET
-                HttpResponseMessage response = await client.GetAsync(url+"lists");
-                if (response.IsSuccessStatusCode)
-                {
-                    //Heyloyalty are returning an json array.
-                    ArrayList list = await response.Content.ReadAsAsync<ArrayList>();
-                    
-                    /**
-                     * Here we are writing out our first object, but could handle it the way you want.
-                     */
-                    Console.WriteLine(list[0]);
-                }    
+            /**
+             * Heyloyalty partner api settings
+             * Change isPartner to true to use the partner api
+             */
+            var isPartner = false;
+
+            var partnerApiKey = ""; //this key needs to be given to you by Heyloyalty
+            var partnerApiSecret = ""; //this secert needs to be given to you by Heyloyalty
+            var partnerApiUrl = "reseller/";
+
+            //if partner variable is set to true, use the partner api settings
+            if (isPartner)
+            {
+                apiKey = partnerApiKey;
+                apiSecret = partnerApiSecret;
+                apiUrl = partnerApiUrl;
+            }
+
+            //Generate authentication headers:
+            var timeStamp = DateTime.Now.ToString("R");
+            var hmacsha256 = new HMACSHA256(System.Text.Encoding.UTF8.GetBytes(apiSecret));
+            hmacsha256.ComputeHash(System.Text.Encoding.UTF8.GetBytes(timeStamp.ToString()));
+            var hashstring = BitConverter.ToString(hmacsha256.Hash).Replace("-", "").ToLower();
+            var requestSignature = Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes(hashstring));
+            var authorizationString = Convert.ToBase64String(System.Text.Encoding.UTF8.GetBytes(apiKey + ":" + requestSignature));
+
+            var client = new HttpClient();
+            client.DefaultRequestHeaders.Add("X-Request-Timestamp", timeStamp);
+            client.DefaultRequestHeaders.Add("Authorization", "Basic " + authorizationString);
+            client.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+
+            // HTTP GET
+            HttpResponseMessage response = await client.GetAsync(url + "lists");
+            if (response.IsSuccessStatusCode)
+            {
+                //Heyloyalty are returning an json array.
+                ArrayList list = await response.Content.ReadAsAsync<ArrayList>();
+
+                /**
+                 * Here we are writing out our first object, but could handle it the way you want.
+                 */
+                Console.WriteLine(list[0]);
             }
         }
     }
-	
+}
+```
 ## Note about Python
 This is the python equivalent to the php Request signature creation shown above
+```python
+from datetime import datetime    
+import hashlib
+import hmac
+import base64
 
-    from datetime import datetime    
-    import hashlib
-    import hmac
-    import base64
-
-    now =  datetime.now() #current time
-    timestamp = now.strftime("%a, %d %b %Y %H:%M:%S GMT")  #RFC 1123 format
-    api_key = "------------" #replace with you API key from your account
-    secret_key = "---------------------" #replace with API secret from your account
+now =  datetime.now() #current time
+timestamp = now.strftime("%a, %d %b %Y %H:%M:%S GMT")  #RFC 1123 format
+api_key = "------------" #replace with you API key from your account
+secret_key = "---------------------" #replace with API secret from your account
     
-    byte_key = bytes(secret_key, 'UTF-8')
-    stamp = timestamp.encode()
+byte_key = bytes(secret_key, 'UTF-8')
+stamp = timestamp.encode()
     
-    hmac_value = hmac.new(byte_key, stamp, hashlib.sha256).hexdigest()
-    hmac_value = hmac_value.encode()
-    encoded = base64.b64encode(hmac_value)
+hmac_value = hmac.new(byte_key, stamp, hashlib.sha256).hexdigest()
+hmac_value = hmac_value.encode()
+encoded = base64.b64encode(hmac_value)
     
-    print('api key: ' + api_key)
-    print("timestamp: " + timestamp)
-    print("encoded: " + encoded.decode())	 
-
+print('api key: ' + api_key)
+print("timestamp: " + timestamp)
+print("encoded: " + encoded.decode())	 
+```
 ## Note about NodeJS
 
 This example shows how to get members from a list in NodeJS. It uses the built-in `crypto` module to generate the authentication headers.

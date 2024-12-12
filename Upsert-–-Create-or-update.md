@@ -62,7 +62,7 @@ add the key-value "search_temporary": true, to the existence json, before the me
 			"firstname": "James",
 			"lastname": "Heyloyalty",
 			"mobile": "121314151313",
-			"email": "cst@heyloyalty.com",
+			"email": "support@heyloyalty.com",
 			"birthdate": "1982-05-01",
 			"address": "Jens Baggesens vej 47",
 			"postalcode": "8200",

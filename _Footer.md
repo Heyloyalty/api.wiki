@@ -1,1 +1,1 @@
-Heyloyalty – Jens Baggesens Vej 47 – 8200 Aarhus N – Denmark - Tel. 87 300 333
+Heyloyalty – Jens Baggesens Vej 47 – 8200 Aarhus N – Denmark - Tel. 87 300 399

@@ -1,5 +1,6 @@
 **Still in development!!**
-Since this is still in development, features and options might be added later. Existing documentation will 
+Since this is still in development, features and options might be added later. Existing documentation will updated accordingly
+
 
 If prefered, you can add, delete or update products directly via our API. 
 After setting up a productfeed, you can use a GET request to get the fields for your specific productfeed. 

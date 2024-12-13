@@ -34,7 +34,7 @@ Add any field, already created on the productfeed mapping, relevant for the prod
 	[{
 	   "productId": "17714",
 	   "Productname": "Ophold p\u00e5 Hotel Norden",
-	   "Productpageurl": "https:\/\/dealhunter.dk\/deals\/ophold-pa-hotel-norden-17714",
+	   "Productpageurl": "https:\/\/heyloyalty.dk\/tilbud\/ophold-pa-hotel-17714",
 	   "Productpictureurl": "https:\/\/heyloyalty.s3.amazonaws.com\/uploads\/Zc4p0dd_293x196.jpg",
 	   "Categoryid": "1",
 	   "Categoryname": "Rejser",

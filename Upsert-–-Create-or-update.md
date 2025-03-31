@@ -51,13 +51,17 @@ In the above example, the email will be used as the unique identifier to update 
 
 
 ### When using opt-in
-If your list is using opt-in (meaning members need to accept the sign-up to the list), you can add a key-value pair, that will search through temporary members as well and update those if no active member is found.
+If your list is using opt-in (meaning members need to accept the sign-up to the list), you can add a key-value pair, that will search through temporary members as well and update those if no active member is found. If omitted, the action will not look through temporary members
 
 add the key-value "search_temporary": true, to the existence json, before the member-key
+
+If you wish to skip the optin process and have the member create immediately, you can do that as well, using the key-value "skipOptIn", with the value 1.
+If omitted, the member will be created with an optin handle (and an optin-automation will be sent, if set up)
 
 	{
 		"unique_field": "mobile",
 		"search_temporary": true,
+                "skipOptIn": 1,
 		"member": {
 			"firstname": "James",
 			"lastname": "Heyloyalty",

@@ -299,9 +299,9 @@ Update products with the current mapping.
 	
 ### Parameters
 
-Name         | Description                   | Default
+Name         | Description                   | Required
 ------------ | ----------------------------- | -------
-id           | productfeed id                |  
+id           | productfeed id                |  x
 
 ### Response
 

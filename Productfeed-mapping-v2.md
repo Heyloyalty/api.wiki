@@ -286,3 +286,37 @@ The same Errors as create/upsert endpoint
 ## Delete a productfeed mapping
 
 The mapping can only be deleted by deleting a producfeed
+
+
+
+<a name="fetch"></a>
+## Update product feed data
+
+Update products with the current mapping.
+
+	PUT /integrations/productfeed/refresh
+	
+### Parameters
+
+Name         | Description                   | Default
+------------ | ----------------------------- | -------
+id           | productfeed id                |  
+
+### Response
+
+Status: 200 OK
+```
+{
+  "message": "feed set to update"
+}
+```
+
+### Errors
+Productfeed not found
+
+Status: 400 Not Found
+```
+{
+  "message": "unable to find the specified feed"
+}
+```

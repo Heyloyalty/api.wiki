@@ -4,6 +4,7 @@
 * [List productfeed mappings](#list)
 * [Create a productfeed mapping](#create)
 * [Edit a productfeed mapping](#edit)
+* [Update product feed datag](#fetch)
 
 
 All endpoints can receive the unauthorized response:

@@ -129,7 +129,7 @@ We recommend using the update endpoint for updating or overwriting the mapping a
 | mappingTypes[{fieldName}][{type}] | field type for all standard mapping fields | object  |          | {<br>    "productId": "string",<br>    "name": "string",<br>    "url": "string",<br>    "originalPrice": "string",<br>    "salePrice": "string",<br>    "discount": "string",<br>    "description": "string",<br>    "imageUrl": "string",<br>    "currency": "string",<br>    "categoryName": "string",<br>    "categoryId": "string",<br>    "brandName": "string",<br>    "brandId": "string",<br>    "inStock": "string"<br>  } | types = string,number,date,url        |
 
 
-OBS: Following fields which is returned from a GET request can be parsed along but will ALWAYS be ignored.
+OBS: The following fields, which is returned by the "Get productfeed mapping" request, can be parsed along safely but will ALWAYS be ignored.
 
 | fieldName                       |
 | ------------------------------- |

@@ -144,6 +144,9 @@ We recommend using the update endpoint for updating or overwriting the mapping a
 Expect Custom field ID's to change on every update or overwrite
 The customFields field is not required to make a productfeed so when a field is set as required below it means it is required specifically when wanting to create custom mapping fields.
 
+**OBS:** If two custom fields with the same name is parsed, it will at random take  one of the parsed fields and either create a new field or update an existing field with that name in the productfeed mapping.
+
+
 Create new custom field:
 
 | Name                    | Description          | Type   | Required | Allowed values            |

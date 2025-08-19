@@ -135,8 +135,10 @@ We recommend using the update endpoint for updating or overwriting the mapping a
 
 | fieldName                       |
 | ------------------------------- |
+| id                              |
 | mappingTypes['id']              |
 | mappingTypes['product_feed_id'] |
+
 
 
 ### CUSTOM FIELDS:

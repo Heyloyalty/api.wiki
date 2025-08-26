@@ -32,7 +32,7 @@ No mapping
 status: 200 OK
 ```
 {
-  "customMapping": []
+  "customFields": []
 }
 ```
 
@@ -82,7 +82,7 @@ Status: 200 OK
     "brandId": "string",
     "inStock": "string"
   },
-  "customMapping": [
+  "customFields": [
     {
       "id": 70,
       "name": "shippingPrice",
@@ -153,41 +153,41 @@ Create new custom field:
 
 | Name                    | Description          | Type   | Required | Allowed values            |
 | ----------------------- | -------------------- | ------ | -------- | ------------------------- |
-| customMapping           |                      | array  | x        |                           |
-| customMapping.*         |                      | object | x        |                           |
-| customMapping.*.name    | Custom field name    | string | x        |                           |
-| customMapping.*.mapping | Custom field mapping | string | x        |                           |
-| customMapping.*.type    | Custom field type    | string | x        | string, number, date, url |
+| customFields           |                      | array  | x        |                           |
+| customFields.*         |                      | object | x        |                           |
+| customFields.*.name    | Custom field name    | string | x        |                           |
+| customFields.*.mapping | Custom field mapping | string | x        |                           |
+| customFields.*.type    | Custom field type    | string | x        | string, number, date, url |
 
 Update existing field:
 Note custom fields change id after every create/update
 
 | Name                    | Description                 | Type    | Required | Allowed values            |
 | ----------------------- | --------------------------- | ------- | -------- | ------------------------- |
-| customMapping           |                             | array   | x        |                           |
-| customMapping.*         |                             | object  | x        |                           |
-| customMapping.*.id      | Id of existing custom field | integer | x        |                           |
-| customMapping.*.name    | Custom field name           | string  | x        |                           |
-| customMapping.*.mapping | Custom field mapping        | string  | x        |                           |
-| customMapping.*.type    | Custom field type           | string  | x        | string, number, date, url |
+| customFields           |                             | array   | x        |                           |
+| customFields.*         |                             | object  | x        |                           |
+| customFields.*.id      | Id of existing custom field | integer | x        |                           |
+| customFields.*.name    | Custom field name           | string  | x        |                           |
+| customFields.*.mapping | Custom field mapping        | string  | x        |                           |
+| customFields.*.type    | Custom field type           | string  | x        | string, number, date, url |
 
 
 Delete existing field:
 
 | Name                              | Description                    | Type    | Required | Allowed values                        | Note                                                                                            |
 | --------------------------------- | ------------------------------ | ------- | -------- | ------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| customMapping                     |                                | array   | x        |                                       |                                                                                                 |
-| customMapping.*                   |                                | object  | x        |                                       |                                                                                                 |
-| customMapping.*.id                | Id of existing custom field    | integer | x        |                                       |                                                                                                 |
-| customMapping.*.deleteCustomField | Delete the chosen custom field | boolean | x        | "true",true,"false",false,1,"1",0,"0" | If this field is a falsy value the call becomes an update instead and will be validated as such |
+| customFields                     |                                | array   | x        |                                       |                                                                                                 |
+| customFields.*                   |                                | object  | x        |                                       |                                                                                                 |
+| customFields.*.id                | Id of existing custom field    | integer | x        |                                       |                                                                                                 |
+| customFields.*.deleteCustomField | Delete the chosen custom field | boolean | x        | "true",true,"false",false,1,"1",0,"0" | If this field is a falsy value the call becomes an update instead and will be validated as such |
 
 
-Partial example only showing the customMapping part of the call where a create, update and delete is handled in the same call. This is valid to do:
+Partial example only showing the customFields part of the call where a create, update and delete is handled in the same call. This is valid to do:
 ```
 {
 "product_feed_id": 16,
 .....,
-"customMapping": [
+"customFields": [
   {
     "name": "fieldName",
     "mapping": "fieldMapping",

@@ -142,8 +142,12 @@ Updates a productfeed
 | id    | productfeed id |
 
 ### Parameters
-
-The same parameters and requirements as Create productfeed applies.
+| Name      | Description                  | Type            | Required | Allowed values  |
+| --------- | ---------------------------- | --------------- | -------- | --------------- |
+| name      | productfeed name             | string          | x        |                 |
+| url       | productfeed url              | string          | x        |                 |
+| setUpdate | productfeed update frequency | string\|integer |          | 4, 8, 12, 24    |
+| list_id   | connect productfeed to list  | string\|integer |          |                 |
 
 ### Response
 

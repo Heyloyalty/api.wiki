@@ -90,7 +90,7 @@ Adds a new productfeed
 | list_id   | connect productfeed to list  | string\|integer |          |                 |
 
 ### Notes
-if no list_id is provided the productfeed will default ot being accessible from all lists
+if no list_id is provided the productfeed will default to being accessible from all lists
 
 
 ### Response
